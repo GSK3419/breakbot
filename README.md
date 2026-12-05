@@ -4,7 +4,7 @@ BreakBot is a proposed autonomous, evidence-driven website quality assurance pla
 
 BugLab is a proposed controlled benchmark website with deliberately introduced defects and clean control pages. It would help assess BreakBot's findings and false positives under known conditions.
 
-This repository is at Stage 00, Project Initialization, for the Build with Codex One-Month Challenge. The project definition and architecture are pending validation. Application and benchmark development are pending.
+This repository is at Stage 01, Understand, for the Build with Codex One-Month Challenge. The project definition and architecture are pending validation. Application and benchmark development are pending.
 
 ## Project records
 

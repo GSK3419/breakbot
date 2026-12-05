@@ -5,7 +5,7 @@ Record authentic artifacts with their date, task, source, and observed outcome. 
 | Stage | Directory | Evidence |
 | --- | --- | --- |
 | 00 · Project Initialization | [00-initialization](00-initialization/) | [Task 00-001 repository inspection](00-initialization/task-00-001.md), [Task 00-002 finalization](00-initialization/task-00-002.md), [Task 00-003 remote verification](00-initialization/task-00-003.md), [Task 00-004 closure approval](00-initialization/task-00-004.md) |
-| 01 · Understand | [01-understand](01-understand/) | Pending |
+| 01 · Understand | [01-understand](01-understand/) | [BB-01-001 repository baseline verification](01-understand/task-01-001.md), [BB-01-002 stage activation](01-understand/task-01-002.md) |
 | 02 · Plan | [02-plan](02-plan/) | Pending |
 | 03 · Build | [03-build](03-build/) | Pending |
 | 04 · Test | [04-test](04-test/) | Pending |
