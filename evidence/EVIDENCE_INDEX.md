@@ -1,0 +1,15 @@
+# Evidence index
+
+Record authentic artifacts with their date, task, source, and observed outcome. Keep raw and confidential material local. Review and sanitize evidence before adding it to Git. Record actual session usage in [model-usage.csv](model-usage.csv) and use `unknown` for values that could not be verified.
+
+| Stage | Directory | Evidence |
+| --- | --- | --- |
+| 00 · Project Initialization | [00-initialization](00-initialization/) | [Task 00-001 repository inspection](00-initialization/task-00-001.md), [Task 00-002 finalization](00-initialization/task-00-002.md) |
+| 01 · Understand | [01-understand](01-understand/) | Pending |
+| 02 · Plan | [02-plan](02-plan/) | Pending |
+| 03 · Build | [03-build](03-build/) | Pending |
+| 04 · Test | [04-test](04-test/) | Pending |
+| 05 · Review | [05-review](05-review/) | Pending |
+| 06 · Document | [06-document](06-document/) | Pending |
+| 07 · Ship | [07-ship](07-ship/) | Pending |
+| 08 · Automate | [08-automate](08-automate/) | Pending |

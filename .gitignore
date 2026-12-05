@@ -1,0 +1,40 @@
+# Local credentials, environment files, and key material
+.env
+.env.*
+!.env.example
+.envrc
+.aws/
+.ssh/
+.secrets/
+secrets/
+credentials.json
+*.local.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local editors and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+
+# Local dependencies, caches, build and test output
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+build/
+dist/
+coverage/
+test-results/
+*.log
+*.tmp
+
+# Raw evidence stays local until reviewed and sanitized
+/evidence/**/raw/
+/evidence/**/private/

@@ -1,0 +1,3 @@
+session_id,stage,date,task,model,reasoning_effort,selection_rationale,capabilities_used,outcome,validation,evidence_reference,commit_reference
+unknown,00,2026-12-05,00-001,6.2 sol,medium,unknown,PowerShell and Git inspection plus workspace edits,Foundation prepared and subsequently approved subject to final verification,Repository baseline and foundation checks passed,evidence/00-initialization/task-00-001.md,commit containing this record
+unknown,00,2026-12-05,00-002,6.2 sol,medium,unknown,PowerShell and Git inspection plus remote fetch and workspace edits,Reviewed foundation prepared for integration,Fetched origin/main matched initial local main and foundation checks passed,evidence/00-initialization/task-00-002.md,commit containing this record
