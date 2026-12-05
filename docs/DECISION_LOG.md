@@ -10,3 +10,12 @@ Record significant decisions with a date, status, rationale, and approval refere
 | 2026-12-05 | Use per-stage evidence directories and record session usage in the model-usage CSV. | Approved | User's Task 00-001 instructions specify the evidence structure and CSV fields. |
 | 2026-12-05 | Integrate the Stage 00 governance foundation into `main` after final verification. Begin Understand separately after initialization. | Approved | User's Task 00-002 approval authorizes the specified commit and push subject to successful validation. The user reports that the Master Discovery review recommended finalization. |
 | 2026-12-05 | Activate Stage 01 and create `stage/01-understand` from approved `main` commit `5faeda651990dc87a5f849caa8102199612c9bdc`. | Approved | The operator explicitly authorized activation and local branch creation in BB-01-002 and reported the Stage 01 coordination chat's acceptance of BB-01-001 with non-blocking warnings. See the [activation evidence](../evidence/01-understand/task-01-002.md). |
+| 2026-12-05 | Continue investigating BreakBot. | Approved | BB-01-003 permits continued investigation based on the [secondary evidence](research/PROBLEM_VALIDATION.md). |
+| 2026-12-05 | Select the primary target audience. | Deferred | BB-01-003 leaves selection open. Solo developers and small teams remain a recommendation for further study. |
+| 2026-12-05 | Explore AI-assisted development as a primary use case. | Proposed | BB-01-003 retains it as a candidate use case. |
+| 2026-12-05 | Prioritize evidence-backed discovery and regression verification for investigation. | Proposed | BB-01-003 provisionally approves this research priority. Product scope and capability claims remain open. |
+| 2026-12-05 | Avoid claims of comprehensive autonomous QA. | Approved | BB-01-003 limits the proposed product to objective checks or behavior evaluated against explicit expectations. |
+| 2026-12-05 | Adopt the refined working problem definition. | Approved | BB-01-003 approves the problem statement in the [project brief](PROJECT_BRIEF.md). |
+| 2026-12-05 | Select architecture and technologies. | Deferred | BB-01-003 leaves these decisions to Plan and its approval process. |
+| 2026-12-05 | Make claims of market demand or competitive originality. | Deferred | BB-01-003 identifies both as unvalidated. |
+| 2026-12-05 | Defer independent user interviews and disclose the research limitations. | Approved | BB-01-003 approves the deferral. The [user research](research/USER_RESEARCH.md) records the resulting limits. |
