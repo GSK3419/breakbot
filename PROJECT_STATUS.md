@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
-| Latest task | BB-02-003E · Git Recovery and Security Blocker Escalation |
+| Latest task | BB-02-004 · Platform-independent Data Contracts and CLI Planning |
 | Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -62,6 +62,10 @@ BB-02-003C proposes prepared native Linux for feasibility, with WSL2 as conditio
 The operator accepted BB-02-003C with warnings. BB-02-003D recommends NO-GO for WSL2 provisioning on the assessed laptop on the current schedule and proposes escalating lab selection to Master Discovery. No environment, provisioning, experiment or release change has been authorized. UR-03 remains Proposed and UR-05 remains open. [WSL2 assessment](evidence/02-plan/task-02-003D.md)
 
 BB-02-003E preserved the six BB-02-003D files in verified local commit `0b1679b11cdcfb1cf4f4187a506bb6a3f5021d35`. The interim handoff recommends bounded platform-independent Plan work while Master Discovery reviews lab availability. Stage 03 remains blocked by UR-05, UR-03 remains Proposed, and BB-02-003B remains unauthorized. Plan closure and the historical dates require review in the reforecast. [Coordination handoff](docs/handoffs/02-plan-security-blocker-escalation.md) · [Recovery evidence](evidence/02-plan/task-02-003E.md)
+
+The operator confirmed that Master Discovery's decision remains pending and no prepared native Linux machine has been verified as available. Investigate access to an existing prepared native Linux machine first. A disposable remote Linux lab requires explicit operator approval. Review release-platform implications and competition eligibility before changing the conditional Windows release direction. If neither environment can be secured promptly, reforecast delivery against the 27 December internal submission target and preserve the protected 14-hour contingency.
+
+BB-02-004 remains limited to platform-independent data contracts and CLI planning. UR-03 remains Proposed. UR-05 remains open and blocks Stage 03. BB-02-003B remains unauthorized. This coordination record establishes no architecture approval or feasibility result. Provisioning, paid services, security experiments, release-platform changes and Build activation remain unauthorized. [Proposed contract](docs/DATA_CONTRACTS_AND_CLI.md) · [Coordination and validation evidence](evidence/02-plan/task-02-004.md)
 
 ## Schedule escalation
 
