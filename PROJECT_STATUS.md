@@ -2,17 +2,67 @@
 
 | Item | Status |
 | --- | --- |
-| Latest stage | Stage 00 · Project Initialization |
-| Latest task | 00-004 · Approve and Close Stage 00 |
-| Initialization | Stage 00 approved for closure on 5 December 2026. Closure takes effect when these records are integrated into `main`. |
-| BreakBot and BugLab | Proposed, subject to Understand-stage validation |
-| Application implementation | Pending |
-| Architecture and technology stack | Pending decisions and approval |
-| Next official stage | Stage 01 · Understand, not started |
+| Active stage | Stage 01 · Understand, approved for closure pending successful integration verification. Stage 02 is inactive. |
+| Latest task | BB-01-010B · Final Understand Disposition, Merge and Closure |
+| Current stage branch | `stage/01-understand` |
+| Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
+| BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
+| Problem discovery | Working problem definition approved. Secondary research provisionally approved for further investigation. |
+| Primary target audience | AI-assisted solo web developers |
+| Independent user interviews | Deferred |
+| MVP scope | Broken internal links, broken conventional images, and uncaught page-initialization exceptions. |
+| Minimum delivery planning baseline | Complete local CLI and 18-case BugLab. The lightweight web interface and 30-case benchmark are conditional enhancements. |
+| Market demand and competitive originality | Unvalidated |
+| Feasibility | All three controlled defect categories supported by paired runs. BB-01-005A and BB-01-005B accepted with warnings. |
+| Evaluation methodology | BB-01-006 accepted with warnings. Provisional 30-case target and approved 18-case fallback. |
+| Product requirements | BB-01-007 accepted with warnings. Definition of Done and numerical release thresholds remain provisional. |
+| Viability decision | Conditional GO for preparation. BB-01-008 accepted with warnings. |
+| Understand review | BB-01-010A accepted with warnings. The operator authorized a merge commit for [PR #1](https://github.com/GSK3419/breakbot/pull/1) after validation and approved closure subject to verified integration. |
+| Engineering budget | BB-01-010B planning estimate is 140 gross hours, 14 protected hours, and 126 usable hours. Expected and difficult estimates are 55 and 88 hours. |
+| Financial target | Zero additional paid infrastructure expenditure. |
+| Experimental technology candidates | Direct CDP and Playwright retained for comparison during Plan |
+| Application implementation | Has not started |
+| Architecture and technology stack | Undecided |
+| Understand target | Original target of 6 December 2026 passed. Master Discovery accepted the revised availability for planning. Plan still needs to reforecast the checkpoints. |
 | Workshop | 28 November 2026 |
 | Expected submission deadline | 28 December 2026 |
 | Internal submission target | 27 December 2026 |
+| Official competition instructions | Operator reports that workshop instructions permit a live project URL or runnable release. Local CLI eligibility is provisionally assumed. Deadline and exact eligibility remain independently unverified. |
 
-Stage 00 established repository governance, documentation, and evidence tracking. Before the closure commit, local `main` and GitHub's `main` both pointed to the approved initialization commit `b3decfa37af654320eb5df20c31716dd2fd09ee8`. The closure commit, once integrated, is the approved baseline for Stage 01. See the handoff for the verification results and Stage 01 prerequisites.
+Stage 00 established repository governance, documentation, and evidence tracking. The Understand branch was created from the approved closure commit `5faeda651990dc87a5f849caa8102199612c9bdc`. See the [baseline verification](evidence/01-understand/task-01-001.md) and [stage activation evidence](evidence/01-understand/task-01-002.md).
+
+BB-01-003 recorded seven problem hypotheses, five candidate personas, and the source checks supporting continued investigation. See the [problem validation](docs/research/PROBLEM_VALIDATION.md), [user research](docs/research/USER_RESEARCH.md), and [task evidence](evidence/01-understand/task-01-003.md).
+
+BB-01-004 documented substantial competitor overlap and narrowed the proposed product direction. Defect-specific evidence remains an unvalidated opportunity. See the [competitor analysis](docs/research/COMPETITOR_ANALYSIS.md) and [task evidence](evidence/01-understand/task-01-004.md).
+
+BB-01-005A detected and independently reproduced three fixture defects, generated tests from the findings, and recorded nine intended failures and nine corrected passes. The evidence supports controlled fixture feasibility. Production behavior remains unevaluated. See the [spike evidence](evidence/01-understand/task-01-005A.md).
+
+BB-01-005B reconciled the spike records and documented the approved engineering principles, provisional candidates, and open risks. Stage 01 remains active. See the [technical feasibility synthesis](docs/research/FEASIBILITY.md), [risk register](docs/research/RISK_REGISTER.md), and [task evidence](evidence/01-understand/task-01-005B.md).
+
+BB-01-006 specified the evaluation protocol, integrity gates, benchmark inventory, and comparative plan. Benchmark implementation and measurements are future work. See the [evaluation methodology](docs/research/EVALUATION_METHODOLOGY.md), [benchmark specification](docs/research/BENCHMARK_SPECIFICATION.md), and [task evidence](evidence/01-understand/task-01-006.md).
+
+BB-01-007 recorded the approved product identity, audience, delivery fallback, and requirements. Stage 01 remains active. See the [project brief](docs/PROJECT_BRIEF.md), [requirements](docs/REQUIREMENTS.md), and [task evidence](evidence/01-understand/task-01-007.md).
+
+BB-01-008 recorded the Conditional GO, active delivery baseline, capacity and cost constraints, and revised schedule proposal. L02 now requires a missing relative destination returning HTTP 404. See the [viability assessment](docs/research/VIABILITY_ASSESSMENT.md), [benchmark specification](docs/research/BENCHMARK_SPECIFICATION.md), and [task evidence](evidence/01-understand/task-01-008.md).
+
+BB-01-009A reconciled the requirements and historical spike, corrected stale README and benchmark introduction wording, and prepared the Plan handoff. BB-01-009B published the authorized stage branch and verified the open PR. Stage 01 remains active. Stage 02 entry still requires explicit approval, a verified merged baseline, and disposition of schedule, competition instructions, and remaining capacity. See the [audit](docs/research/UNDERSTAND_STAGE_REVIEW.md), [Plan handoff](docs/handoffs/01-understand.md), and [publication evidence](evidence/01-understand/task-01-009B.md).
+
+BB-01-010B accepted the [formal review](evidence/01-understand/task-01-010A.md) with warnings. The operator resolved UR-01 for planning, accepted UR-02's remaining uncertainty for transition, and carried UR-03 through UR-05 into Plan as obligations. See the [closure evidence](evidence/01-understand/task-01-010B.md) and [approved Understand handoff](docs/handoffs/01-understand.md). Stage 02 requires separate authorization.
+
+## Schedule escalation
+
+The coordination chat's earlier compressed proposal is preserved below. BB-01-008 records the [historical 56-hour proposal](docs/research/VIABILITY_ASSESSMENT.md#proposed-remaining-schedule). The later [Master Discovery disposition](docs/research/VIABILITY_ASSESSMENT.md#bb-01-010b-master-discovery-disposition) accepts revised availability for planning. The roadmap remains in effect.
+
+| Stage or milestone | Proposed dates |
+| --- | --- |
+| Understand | 13–14 December |
+| Plan | 14–15 December |
+| Build | 16–20 December |
+| Test | 21–22 December |
+| Review | 23 December |
+| Document | 24 December |
+| Ship | 25 December |
+| Automate | 26 December |
+| Internal submission | 27 December |
 
 See the [initialization handoff](docs/handoffs/00-initialization.md), [roadmap](docs/ROADMAP.md), [decision log](docs/DECISION_LOG.md), and [evidence index](evidence/EVIDENCE_INDEX.md).
