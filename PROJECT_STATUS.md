@@ -17,7 +17,7 @@
 | Evaluation methodology | BB-01-006 accepted with warnings. Provisional 30-case target and approved 18-case fallback. |
 | Product requirements | BB-01-007 accepted with warnings. Definition of Done and numerical release thresholds remain provisional. |
 | Viability decision | Conditional GO for preparation. BB-01-008 accepted with warnings. |
-| Understand review | BB-01-009A accepted with warnings. BB-01-009B verified the remote baseline and prepared publication. Stage PR publication and review are pending. |
+| Understand review | BB-01-009A accepted with warnings. BB-01-009B published the stage branch and verified [PR #1](https://github.com/GSK3419/breakbot/pull/1), which is open for formal review. Merge and closure require explicit approval. |
 | Engineering budget | 70 gross hours, 14 protected contingency hours, and 56 planned hours. Minimum expected effort is 55 hours. Actual remaining capacity requires reconciliation. |
 | Financial target | Zero additional paid infrastructure expenditure. |
 | Experimental technology candidates | Direct CDP and Playwright retained for comparison during Plan |
@@ -45,7 +45,7 @@ BB-01-007 recorded the approved product identity, audience, delivery fallback, a
 
 BB-01-008 recorded the Conditional GO, active delivery baseline, capacity and cost constraints, and revised schedule proposal. L02 now requires a missing relative destination returning HTTP 404. See the [viability assessment](docs/research/VIABILITY_ASSESSMENT.md), [benchmark specification](docs/research/BENCHMARK_SPECIFICATION.md), and [task evidence](evidence/01-understand/task-01-008.md).
 
-BB-01-009A reconciled the requirements and historical spike, corrected stale README and benchmark introduction wording, and prepared the Plan handoff. BB-01-009B verified the GitHub baseline and prepared the authorized stage publication. Stage 01 remains active. Stage 02 entry still requires explicit approval, a verified merged baseline, and disposition of schedule, competition instructions, and remaining capacity. See the [audit](docs/research/UNDERSTAND_STAGE_REVIEW.md), [Plan handoff](docs/handoffs/01-understand.md), and [publication evidence](evidence/01-understand/task-01-009B.md).
+BB-01-009A reconciled the requirements and historical spike, corrected stale README and benchmark introduction wording, and prepared the Plan handoff. BB-01-009B published the authorized stage branch and verified the open PR. Stage 01 remains active. Stage 02 entry still requires explicit approval, a verified merged baseline, and disposition of schedule, competition instructions, and remaining capacity. See the [audit](docs/research/UNDERSTAND_STAGE_REVIEW.md), [Plan handoff](docs/handoffs/01-understand.md), and [publication evidence](evidence/01-understand/task-01-009B.md).
 
 ## Schedule escalation
 
