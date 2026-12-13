@@ -37,6 +37,12 @@ A fully verified regression test would fail against defective behavior for the i
 
 Feasibility research will assess reliable detection, evidence, and verification for these candidates. MVP requirements await approval. Security vulnerability scanning is outside the proposed initial scope.
 
+## Controlled feasibility
+
+The evidence-first defect-to-regression workflow is technically feasible in the evaluated local environment. The spike demonstrated detection, independent reproduction, template-based test generation, intended-failure validation, and paired regression verification for broken internal links, broken images, and page-initialization JavaScript exceptions. These are provisional MVP candidates. Responsive layout and accessibility checks are deferred from the initial core scope.
+
+The results support continuing toward evaluation methodology. Production readiness, general website coverage, statistical reliability, secure public deployment, and competitive superiority remain unvalidated. Final MVP, audience, architecture, and technology stack remain open. See the [technical feasibility synthesis](research/FEASIBILITY.md) and [risk register](research/RISK_REGISTER.md).
+
 ## Questions to resolve
 
 - Which user workflows and defect classes are appropriate for the first evaluation?
