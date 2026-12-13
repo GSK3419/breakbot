@@ -2,9 +2,9 @@
 
 | Item | Status |
 | --- | --- |
-| Active stage | None. Stage 01 · Understand closed with warnings on 13 December 2026. Stage 02 is inactive. |
-| Latest task | BB-01-010B · Final Understand Disposition, Merge and Closure |
-| Integration branch | `main`. The `stage/01-understand` branch is retained. |
+| Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
+| Latest task | BB-02-001 · Approved Baseline Verification and Plan Readiness |
+| Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
 | Problem discovery | Working problem definition approved. Secondary research provisionally approved for further investigation. |
@@ -47,7 +47,9 @@ BB-01-008 recorded the Conditional GO, active delivery baseline, capacity and co
 
 BB-01-009A reconciled the requirements and historical spike, corrected stale README and benchmark introduction wording, and prepared the Plan handoff. BB-01-009B published the authorized stage branch and verified the open PR. See the [audit](docs/research/UNDERSTAND_STAGE_REVIEW.md) and [publication evidence](evidence/01-understand/task-01-009B.md).
 
-BB-01-010B accepted the [formal review](evidence/01-understand/task-01-010A.md) with warnings. The operator resolved UR-01 for planning, accepted UR-02's remaining uncertainty for transition, and carried UR-03 through UR-05 into Plan as obligations. The authorized merge commit integrated the approved stage history on `main`. See the [closure evidence](evidence/01-understand/task-01-010B.md) and [approved Understand handoff](docs/handoffs/01-understand.md). Stage 02 requires separate authorization.
+BB-01-010B accepted the [formal review](evidence/01-understand/task-01-010A.md) with warnings. The operator resolved UR-01 for planning, accepted UR-02's remaining uncertainty for transition, and carried UR-03 through UR-05 into Plan as obligations. The authorized merge commit integrated the approved stage history on `main`. See the [closure evidence](evidence/01-understand/task-01-010B.md) and [approved Understand handoff](docs/handoffs/01-understand.md). Stage 02 required separate authorization.
+
+The operator granted that authorization in BB-02-001. The local `stage/02-plan` branch starts at approved `main` commit `f7c3c6641f77b6d0b40118097b3ff38c6ca0e856`. UR-01 still requires a schedule reforecast. UR-02 requires official verification before release strategy approval. UR-03 and UR-05 must be resolved before implementation, and UR-04 before evaluation protocol freeze. Stage 03 requires separate authorization. See the [Plan readiness evidence](evidence/02-plan/task-02-001.md).
 
 ## Schedule escalation
 
