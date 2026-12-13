@@ -43,3 +43,9 @@ Delivery priority indicates when to escalate an existing open risk. The register
 | TR12 · Competitive overlap | High | Preserve the frozen focused Codex comparison. Obtain coordination approval if completion is at risk. | A favorable focused comparison would still leave broader differentiation unvalidated. |
 | TR09 · Evidence leakage | High | Review exports for sensitive data using defined checks. Stop sharing affected artifacts if leakage is observed and correct redaction. | Unexpected sensitive values can still appear in untested inputs. |
 | TR03 · Flaky observations | High | Keep fresh-context repetitions and retain inconsistent outcomes. Escalate repeated discordance as inconclusive and review before verification claims. | Timing and browser variability remain possible. |
+
+## BB-01-010B closure disposition
+
+- TR16 remains open. For current planning, use the revised 126 usable hours and protect the 14-hour reserve. Reforecast against actual consumption and escalate if current usable capacity or an approved checkpoint is at risk. The 56-hour trigger and one-hour margin above describe the earlier plan.
+- TR17 remains open. The operator accepted provisional local CLI eligibility for Plan transition. Verify official requirements and the deadline before choosing a release strategy. Retain a conditional web demonstration.
+- UR-03 and UR-05 carry into Plan before implementation, particularly for TR01 and TR04. UR-04 carries into Plan before the scoring protocol freezes, particularly for TR08. Existing safety, scope, and release integrity gates remain in effect. [Formal review](../../evidence/01-understand/task-01-010A.md) · [Viability disposition](VIABILITY_ASSESSMENT.md#bb-01-010b-master-discovery-disposition)

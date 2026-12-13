@@ -194,3 +194,11 @@ This gate supports continued preparation. Separate approvals govern stage merge,
 ## Outstanding dependencies and limitations
 
 Master Discovery schedule approval, official rules, remaining operator work slots, and a feasible Plan are required. Costs and capacity are estimates, browser compatibility beyond the tested host remains unevaluated, and independent customer demand and comparative advantage remain unestablished. The 18-case plan preserves required evidence and evaluation obligations. Production safety, reliability, and submission readiness remain future checks.
+
+## BB-01-010B Master Discovery disposition
+
+On 13 December 2026 the operator confirmed at least 10 available project hours per working day with zero planned nonworking days before submission. The conservative 14-day planning window gives 140 gross hours. The fixed 14-hour protected reserve leaves 126 estimated usable hours, yielding a 71-hour margin against 55 expected hours and a 38-hour margin against 88 difficult hours. This satisfies the delivery-capacity transition condition for planning and supersedes the historical availability assumption above. The estimates and the earlier schedule proposal remain historical. Plan will establish dated checkpoints and track actual time.
+
+The operator reported that the workshop announcement permits a live project URL or runnable release and accepted the uncertainty for Plan transition. A runnable local CLI remains a provisional eligibility assumption. The independently unverified expected deadline remains 28 December 2026 and the internal submission target remains 27 December 2026. Confirm authoritative requirements before finalizing the release strategy. A web demonstration is conditional.
+
+Conditional GO remains for preparation. The minimum remains the complete CLI and 18-case BugLab with all three approved categories and the mandatory authorization, evidence, and verification workflow. The 30-case benchmark and web interface remain conditional. [Closure evidence](../../evidence/01-understand/task-01-010B.md)

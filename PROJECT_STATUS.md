@@ -2,8 +2,8 @@
 
 | Item | Status |
 | --- | --- |
-| Active stage | Stage 01 · Understand, activated with operator approval on 5 December 2026 |
-| Latest task | BB-01-009B · Remote Verification and Pull Request Preparation |
+| Active stage | Stage 01 · Understand, approved for closure pending successful integration verification. Stage 02 is inactive. |
+| Latest task | BB-01-010B · Final Understand Disposition, Merge and Closure |
 | Current stage branch | `stage/01-understand` |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -17,17 +17,17 @@
 | Evaluation methodology | BB-01-006 accepted with warnings. Provisional 30-case target and approved 18-case fallback. |
 | Product requirements | BB-01-007 accepted with warnings. Definition of Done and numerical release thresholds remain provisional. |
 | Viability decision | Conditional GO for preparation. BB-01-008 accepted with warnings. |
-| Understand review | BB-01-009A accepted with warnings. BB-01-009B published the stage branch and verified [PR #1](https://github.com/GSK3419/breakbot/pull/1), which is open for formal review. Merge and closure require explicit approval. |
-| Engineering budget | 70 gross hours, 14 protected contingency hours, and 56 planned hours. Minimum expected effort is 55 hours. Actual remaining capacity requires reconciliation. |
+| Understand review | BB-01-010A accepted with warnings. The operator authorized a merge commit for [PR #1](https://github.com/GSK3419/breakbot/pull/1) after validation and approved closure subject to verified integration. |
+| Engineering budget | BB-01-010B planning estimate is 140 gross hours, 14 protected hours, and 126 usable hours. Expected and difficult estimates are 55 and 88 hours. |
 | Financial target | Zero additional paid infrastructure expenditure. |
 | Experimental technology candidates | Direct CDP and Playwright retained for comparison during Plan |
 | Application implementation | Has not started |
 | Architecture and technology stack | Undecided |
-| Understand target | Original target of 6 December 2026 passed. Schedule recovery is at risk and Master Discovery review is pending. |
+| Understand target | Original target of 6 December 2026 passed. Master Discovery accepted the revised availability for planning. Plan still needs to reforecast the checkpoints. |
 | Workshop | 28 November 2026 |
 | Expected submission deadline | 28 December 2026 |
 | Internal submission target | 27 December 2026 |
-| Official competition instructions | Outstanding documentation dependency |
+| Official competition instructions | Operator reports that workshop instructions permit a live project URL or runnable release. Local CLI eligibility is provisionally assumed. Deadline and exact eligibility remain independently unverified. |
 
 Stage 00 established repository governance, documentation, and evidence tracking. The Understand branch was created from the approved closure commit `5faeda651990dc87a5f849caa8102199612c9bdc`. See the [baseline verification](evidence/01-understand/task-01-001.md) and [stage activation evidence](evidence/01-understand/task-01-002.md).
 
@@ -47,9 +47,11 @@ BB-01-008 recorded the Conditional GO, active delivery baseline, capacity and co
 
 BB-01-009A reconciled the requirements and historical spike, corrected stale README and benchmark introduction wording, and prepared the Plan handoff. BB-01-009B published the authorized stage branch and verified the open PR. Stage 01 remains active. Stage 02 entry still requires explicit approval, a verified merged baseline, and disposition of schedule, competition instructions, and remaining capacity. See the [audit](docs/research/UNDERSTAND_STAGE_REVIEW.md), [Plan handoff](docs/handoffs/01-understand.md), and [publication evidence](evidence/01-understand/task-01-009B.md).
 
+BB-01-010B accepted the [formal review](evidence/01-understand/task-01-010A.md) with warnings. The operator resolved UR-01 for planning, accepted UR-02's remaining uncertainty for transition, and carried UR-03 through UR-05 into Plan as obligations. See the [closure evidence](evidence/01-understand/task-01-010B.md) and [approved Understand handoff](docs/handoffs/01-understand.md). Stage 02 requires separate authorization.
+
 ## Schedule escalation
 
-The coordination chat's earlier compressed proposal is preserved below. BB-01-008 records the [revised 56-hour proposal](docs/research/VIABILITY_ASSESSMENT.md#proposed-remaining-schedule) for Master Discovery review. Approval remains pending and the existing roadmap remains in effect.
+The coordination chat's earlier compressed proposal is preserved below. BB-01-008 records the [historical 56-hour proposal](docs/research/VIABILITY_ASSESSMENT.md#proposed-remaining-schedule). The later [Master Discovery disposition](docs/research/VIABILITY_ASSESSMENT.md#bb-01-010b-master-discovery-disposition) accepts revised availability for planning. The roadmap remains in effect.
 
 | Stage or milestone | Proposed dates |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Stage 01 Understand handoff to Plan
 
-**Prepared locally for coordination review on 13 December 2026. Stage 01 remains active.** This handoff records the baseline for a future, separately authorized Stage 02 session. It does not grant transition approval.
+**Approved for handoff on 13 December 2026, subject to verified Stage 01 integration.** Stage 02 remains inactive and requires separate authorization.
 
 ## Product and approved scope
 
@@ -40,11 +40,11 @@ Track detection, reproduction, evidence quality, regression validity, operations
 
 ## Viability and transition dependencies
 
-**Conditional GO** covers continued preparation. The confirmed allocation was 14 working days × five hours = 70 gross hours, with 14 hours protected and 56 planned. Early estimates are 37/55/88 hours. The 55-hour expected minimum leaves one planned hour. Recalculate hours actually remaining and confirm the workdays, especially because the proposed schedule spans 15 calendar dates. Use protected contingency for unexpected core delivery problems. Additional paid infrastructure has a zero target. [Viability assessment](../research/VIABILITY_ASSESSMENT.md)
+**Conditional GO** covers continued preparation. Under UR-01 the operator reported at least 10 hours per working day and no planned nonworking days. The conservative 14-day window gives 140 gross hours. Protecting the fixed 14-hour reserve leaves 126 estimated usable hours, with margins of 71 hours against the 55-hour expected estimate and 38 hours against the 88-hour difficult estimate. This supersedes the historical availability assumption for planning. Reforecast checkpoints against actual consumption. Additional paid infrastructure has a zero target. [Viability disposition](../research/VIABILITY_ASSESSMENT.md#bb-01-010b-master-discovery-disposition)
 
-The highest delivery priorities are schedule (TR16), unauthorized networking (TR04), and scope (TR11). Carry forward incorrect verification (TR01), browser integration (TR10), holdout leakage (TR08), evidence leakage (TR09), competition rules (TR17), overlap (TR12), and limited user validation (TR18–TR19). All 20 risks remain open. The official deadline, submission format, eligibility, judging requirements, and acceptance of a runnable local release need Master Discovery verification. Schedule approval is pending. [Risk register](../research/RISK_REGISTER.md#bb-01-008-delivery-priority)
+The highest delivery priorities remain schedule (TR16), unauthorized networking (TR04), and scope (TR11). Carry forward incorrect verification, browser and benchmark integrity, evidence leakage, competition rules, competitive overlap, and limited user validation. All 20 risks remain open. Under UR-02, the operator accepted the remaining uncertainty for Plan transition. A runnable local CLI is provisionally assumed to qualify based on operator-reported workshop instructions. Verify authoritative rules and the deadline before finalizing release strategy. Keep a web demonstration conditional. [Risk register](../research/RISK_REGISTER.md#bb-01-010b-closure-disposition)
 
-Before Stage 02 can start, complete separately authorized remote review, stage PR validation and coordination review, and obtain explicit approval to merge and close Stage 01. Verify the actual merged `main` baseline after integration. Resolve or obtain explicit coordination disposition of schedule, official rules, and remaining operator capacity. Obtain explicit Stage 02 authorization. The roadmap calls for a dedicated Codex session and ChatGPT coordination chat, and `stage/02-plan` based on the latest approved merged `main`. [Roadmap](../ROADMAP.md)
+The operator accepted the formal review with warnings and authorized integration and closure after verification. Before Stage 02 starts, verify current approved `main` includes the Stage 01 integration and obtain separate Stage 02 authorization. The roadmap calls for dedicated Codex and ChatGPT sessions and `stage/02-plan` from the latest approved `main`. [Roadmap](../ROADMAP.md)
 
 ## Decisions for Plan
 
@@ -57,6 +57,8 @@ Before Stage 02 can start, complete separately authorized remote review, stage P
 | CLI and BugLab | Define CLI inputs, outputs and errors, and plan fixtures, corrected variants, controls, holdout separation, and benchmark preflight. Keep the optional web interface gated by core progress. |
 | Testing and milestones | Trace each Must to executable acceptance work. Plan test layers, performance measurements, benchmark and focused comparison, dependencies, milestones, and a resource-loaded schedule. |
 | Release and automation | Plan reproducible setup, packaging, evidence retention, submission and release steps, and automation under verified rules. Seek approval for consequential decisions. |
+
+Resolve UR-03 and UR-05 before implementation. Separate individual execution outcomes from regression pair outcomes and trace all eight negative challenges. Define site readiness, healthy initialization, timeouts, cancellation, network and resource boundaries, incomplete and inconclusive outcomes, and shared checks for overlapping requirements. Resolve UR-04 before protocol freeze by specifying scoring for missing, inapplicable, unassessed, and partially executed evidence. Preserve approved formulas and integrity gates pending any separately authorized change. [Formal review](../../evidence/01-understand/task-01-010A.md) · [Closure evidence](../../evidence/01-understand/task-01-010B.md)
 
 ## Recommended entry sequence
 
