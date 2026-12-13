@@ -141,3 +141,7 @@ Each inclusive range gives all its requirements the listed proposed disposition.
 | FR43–FR50, NFR10–NFR18 and BL01–BL08 | CLI and 18 cases are the minimum. The web interface and 30 cases are conditional, with a separately proposed holdout subset and no approved change to eligibility. Organize test, benchmark, and release evidence around existing A08–A10 criteria. Keep the focused Codex comparison in scope. |
 
 Technology-sensitive requirements are scope and budgets (FR02/FR05/FR06, NFR01–NFR04), category observability (FR09–FR11), typed and safe evidence exchange (FR17–FR26, NFR05/NFR06/NFR09), identical executable verification (FR28–FR42), local reproducibility and licensing (NFR10/NFR11/NFR14/NFR16), and evaluator separation (BL04/BL05). No requirement amendment is proposed. [Requirements](REQUIREMENTS.md) · [Formal review findings](../evidence/01-understand/task-01-010A.md)
+
+## Execution environment recovery
+
+BB-02-003C proposes feasibility work on a prepared Linux system under the approved controller and supervised-worker split. WSL2 is a fallback that needs separate validation of its integration boundaries. The proposed network and process adapter has no effect on the conditionally approved browser, benchmark or release decisions until the operator reviews evidence and approves any changes. Running a representative ordinary app outside the worker boundary is a required part of the product applicability check. [Recovery evaluation](../evidence/02-plan/task-02-003C.md)
