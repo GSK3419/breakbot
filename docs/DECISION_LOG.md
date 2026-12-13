@@ -91,3 +91,7 @@ References BB-02-002/1 through /7 identify the seven proposal rows above in orde
 | 2026-12-13 | BB-02-002/7 · Versioned runnable CLI, Windows installation validation and GitHub Actions | Conditionally approved | Operator requires competition eligibility and release validation. Gate open. |
 | 2026-12-13 | BB-02-003/1 · Assess an isolated Windows lab, independently confined broker and supervised process group | Proposed | Requires separate approval for the feasibility experiment, verified scope and resource controls, and operator approval of any product mechanism. [Security design](SECURITY_DESIGN.md) |
 | 2026-12-13 | BB-02-003/2 · Use explicit readiness, attempt and pair classifications | Proposed | Separates UR-03 execution results from pair integrity and defines readiness for UR-05. Operator review and acceptance work remain due. [Execution semantics](REGRESSION_SEMANTICS.md) |
+
+| Date | Reference and decision | Status | Basis and remaining gate |
+| --- | --- | --- | --- |
+| 2026-12-13 | BB-02-003A/1 · Prefer a pre-provisioned disposable Windows guest and keep BB-02-003B blocked until it is verified | Proposed | The readiness assessment could not verify a suitable guest, required tools and privileges, or independent enforcement and rollback. Operator review of lab provisioning and separate authorization to execute remain required. [Readiness assessment](../evidence/02-plan/task-02-003A.md) |
