@@ -105,3 +105,7 @@ For sensitivity, removing only known Understand closure gives conservative compa
 ## BB-02-003C alternative feasibility proposal
 
 A prepared native Linux system is the proposed first feasibility candidate. Use independently administered namespace and nftables confinement, a scoped HTTP broker, and cgroup v2 supervision. Test an ordinary local app outside the worker namespace. WSL2 is the conditional fallback if its kernel, integration boundaries, and resource controls can be verified. No prepared environment was established. The Windows guest proposal and its readiness finding above remain historical records. A laboratory result would support only the exercised profile. Release platform, ordinary-site support and implementation readiness remain separate operator decisions. [Recovery comparison and acceptance criteria](../evidence/02-plan/task-02-003C.md)
+
+## BB-02-003D WSL2 readiness
+
+The recommendation is **NO-GO for WSL2 provisioning on the assessed laptop within the submission schedule**. The observed Windows Home 22H2 release is out of servicing, no usable WSL2 environment was verified, and sampled memory headroom was low. Seek a Master Discovery decision on an existing prepared native Linux machine or an explicitly approved isolated remote Linux lab. WSL2 stays conditional for a suitable prepared environment. A different lab needs separate experiment authorization. Release scope and the UR-05 implementation gate remain open. [WSL2 assessment](../evidence/02-plan/task-02-003D.md)

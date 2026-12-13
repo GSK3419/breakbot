@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
-| Latest task | BB-02-003C · Security Architecture Recovery and Alternative Evaluation |
+| Latest task | BB-02-003D · WSL2 Readiness and Environment Decision |
 | Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -58,6 +58,8 @@ The operator accepted BB-02-002 with warnings. BB-02-003 records approval dispos
 The operator accepted BB-02-003 with warnings and authorized a read-only readiness assessment. BB-02-003A found no verified disposable Windows guest ready for BB-02-003B. The experiment is blocked pending a suitable lab, tool and privilege confirmation, and separate execution authorization. UR-03 remains Proposed and UR-05 remains open. [Readiness assessment](evidence/02-plan/task-02-003A.md)
 
 BB-02-003C proposes prepared native Linux for feasibility, with WSL2 as conditional fallback. Neither was verified as ready. Confirm an appropriate environment, privileges and restoration before seeking separate experiment authorization. The Windows release direction remains conditional. UR-03 still awaits operator approval and UR-05 remains a Stage 03 blocker. [Recovery evaluation](evidence/02-plan/task-02-003C.md)
+
+The operator accepted BB-02-003C with warnings. BB-02-003D recommends NO-GO for WSL2 provisioning on the assessed laptop on the current schedule and proposes escalating lab selection to Master Discovery. No environment, provisioning, experiment or release change has been authorized. UR-03 remains Proposed and UR-05 remains open. [WSL2 assessment](evidence/02-plan/task-02-003D.md)
 
 ## Schedule escalation
 
