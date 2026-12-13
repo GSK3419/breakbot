@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
-| Latest task | BB-02-001 · Approved Baseline Verification and Plan Readiness |
+| Latest task | BB-02-002 · Requirements Reconciliation and Architecture Alternatives |
 | Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -22,7 +22,7 @@
 | Financial target | Zero additional paid infrastructure expenditure. |
 | Experimental technology candidates | Direct CDP and Playwright retained for comparison during Plan |
 | Application implementation | Has not started |
-| Architecture and technology stack | Undecided |
+| Architecture and technology stack | BB-02-002 proposes a modular local CLI with supervised execution, TypeScript on Node.js, and Playwright with Chromium. Operator approval and an independently enforced network boundary remain pending. |
 | Understand target | Original target of 6 December 2026 passed. Master Discovery accepted the revised availability for planning. Plan still needs to reforecast the checkpoints. |
 | Workshop | 28 November 2026 |
 | Expected submission deadline | 28 December 2026 |
@@ -50,6 +50,8 @@ BB-01-009A reconciled the requirements and historical spike, corrected stale REA
 BB-01-010B accepted the [formal review](evidence/01-understand/task-01-010A.md) with warnings. The operator resolved UR-01 for planning, accepted UR-02's remaining uncertainty for transition, and carried UR-03 through UR-05 into Plan as obligations. The authorized merge commit integrated the approved stage history on `main`. See the [closure evidence](evidence/01-understand/task-01-010B.md) and [approved Understand handoff](docs/handoffs/01-understand.md). Stage 02 required separate authorization.
 
 The operator granted that authorization in BB-02-001. The local `stage/02-plan` branch starts at approved `main` commit `f7c3c6641f77b6d0b40118097b3ff38c6ca0e856`. UR-01 still requires a schedule reforecast. UR-02 requires official verification before release strategy approval. UR-03 and UR-05 must be resolved before implementation, and UR-04 before evaluation protocol freeze. Stage 03 requires separate authorization. See the [Plan readiness evidence](evidence/02-plan/task-02-001.md).
+
+The operator accepted BB-02-001 with warnings and confirmed its actual model and reasoning effort. BB-02-002 mapped all 76 approved requirements to proposed responsibilities and recorded architecture and stack alternatives for approval. The approved requirements and inherited finding gates continue to apply. [Architecture proposal](docs/ARCHITECTURE.md) · [Technology stack proposal](docs/TECH_STACK.md) · [Task evidence](evidence/02-plan/task-02-002.md)
 
 ## Schedule escalation
 
