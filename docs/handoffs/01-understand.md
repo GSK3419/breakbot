@@ -1,6 +1,6 @@
 # Stage 01 Understand handoff to Plan
 
-**Approved for handoff on 13 December 2026, subject to verified Stage 01 integration.** Stage 02 remains inactive and requires separate authorization.
+**Approved Understand handoff, 13 December 2026.** Stage 01 closed with warnings after verified integration. Stage 02 remains inactive and requires separate authorization.
 
 ## Product and approved scope
 
@@ -76,6 +76,6 @@ Read the repository instructions before running Git for the baseline check in st
 
 ## Repository and evidence references
 
-The approved initialization baseline was `5faeda651990dc87a5f849caa8102199612c9bdc`. BB-01-009A started from local BB-01-008 commit `d7a4b21ce69f49d1341fb8f8d406d6fccf3c45ec`. Key local commits are the spike `5ee2dc043763f90ea1373bfbb007b5100e452a80`, synthesis `21fa975e1cc20ce66d8c9fcfa0b30470fd09f02d`, evaluation `8d409a492db3de073645d67466069b388ad3440f`, and requirements `5fe2feee38170019c9936530efd98796148aeced`. A merged Stage 01 baseline has yet to be verified. Record it from Git after the actual merge.
+The approved initialization baseline was `5faeda651990dc87a5f849caa8102199612c9bdc`. Key commits are the spike `5ee2dc043763f90ea1373bfbb007b5100e452a80`, synthesis `21fa975e1cc20ce66d8c9fcfa0b30470fd09f02d`, evaluation `8d409a492db3de073645d67466069b388ad3440f`, and requirements `5fe2feee38170019c9936530efd98796148aeced`. [PR #1](https://github.com/GSK3419/breakbot/pull/1) integrated stage tip `0468cf66881fb9a88aed01bd38a53d013c180d06` via merge commit `21e934d60a9fed6752391ff6e0c80086255ad836`. When separately authorized, base Stage 02 on verified, approved `main` including this closure record.
 
 Use the [stage review](../research/UNDERSTAND_STAGE_REVIEW.md), [decision log](../DECISION_LOG.md), [project status](../../PROJECT_STATUS.md), [evidence index](../../evidence/EVIDENCE_INDEX.md), [model usage](../../evidence/model-usage.csv), and [audit evidence](../../evidence/01-understand/task-01-009A.md) for provenance and limitations.

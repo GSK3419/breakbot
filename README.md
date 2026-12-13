@@ -6,7 +6,7 @@ The planned workflow explores explicitly authorized local targets within defined
 
 The minimum delivery plan is a complete runnable local CLI with an 18-case BugLab benchmark. The lightweight web interface and 30-case benchmark are conditional enhancements. BugLab will evaluate seeded defects, corrected variants, clean controls, and negative verification challenges.
 
-Stage 01 · Understand remains active. The local audit and Plan handoff are ready for coordination review. Production implementation and the full BugLab benchmark have not started. A separate [controlled feasibility experiment](experiments/01-feasibility/README.md) demonstrated paired verification for three local fixture defects. General coverage, production reliability, and production security remain unevaluated.
+Stage 01 · Understand closed with warnings after PR #1 merged. Stage 02 · Plan awaits separate authorization. Production implementation and the full BugLab benchmark have not started. A separate [controlled feasibility experiment](experiments/01-feasibility/README.md) demonstrated paired verification for three local fixture defects. General coverage, production reliability, and production security remain unevaluated.
 
 ## Project records
 

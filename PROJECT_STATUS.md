@@ -2,9 +2,9 @@
 
 | Item | Status |
 | --- | --- |
-| Active stage | Stage 01 · Understand, approved for closure pending successful integration verification. Stage 02 is inactive. |
+| Active stage | None. Stage 01 · Understand closed with warnings on 13 December 2026. Stage 02 is inactive. |
 | Latest task | BB-01-010B · Final Understand Disposition, Merge and Closure |
-| Current stage branch | `stage/01-understand` |
+| Integration branch | `main`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
 | Problem discovery | Working problem definition approved. Secondary research provisionally approved for further investigation. |
@@ -17,7 +17,7 @@
 | Evaluation methodology | BB-01-006 accepted with warnings. Provisional 30-case target and approved 18-case fallback. |
 | Product requirements | BB-01-007 accepted with warnings. Definition of Done and numerical release thresholds remain provisional. |
 | Viability decision | Conditional GO for preparation. BB-01-008 accepted with warnings. |
-| Understand review | BB-01-010A accepted with warnings. The operator authorized a merge commit for [PR #1](https://github.com/GSK3419/breakbot/pull/1) after validation and approved closure subject to verified integration. |
+| Understand review | BB-01-010A accepted with warnings. [PR #1](https://github.com/GSK3419/breakbot/pull/1) merged at `21e934d60a9fed6752391ff6e0c80086255ad836`. BB-01-010B verified integration and closed Stage 01. |
 | Engineering budget | BB-01-010B planning estimate is 140 gross hours, 14 protected hours, and 126 usable hours. Expected and difficult estimates are 55 and 88 hours. |
 | Financial target | Zero additional paid infrastructure expenditure. |
 | Experimental technology candidates | Direct CDP and Playwright retained for comparison during Plan |
@@ -45,9 +45,9 @@ BB-01-007 recorded the approved product identity, audience, delivery fallback, a
 
 BB-01-008 recorded the Conditional GO, active delivery baseline, capacity and cost constraints, and revised schedule proposal. L02 now requires a missing relative destination returning HTTP 404. See the [viability assessment](docs/research/VIABILITY_ASSESSMENT.md), [benchmark specification](docs/research/BENCHMARK_SPECIFICATION.md), and [task evidence](evidence/01-understand/task-01-008.md).
 
-BB-01-009A reconciled the requirements and historical spike, corrected stale README and benchmark introduction wording, and prepared the Plan handoff. BB-01-009B published the authorized stage branch and verified the open PR. Stage 01 remains active. Stage 02 entry still requires explicit approval, a verified merged baseline, and disposition of schedule, competition instructions, and remaining capacity. See the [audit](docs/research/UNDERSTAND_STAGE_REVIEW.md), [Plan handoff](docs/handoffs/01-understand.md), and [publication evidence](evidence/01-understand/task-01-009B.md).
+BB-01-009A reconciled the requirements and historical spike, corrected stale README and benchmark introduction wording, and prepared the Plan handoff. BB-01-009B published the authorized stage branch and verified the open PR. See the [audit](docs/research/UNDERSTAND_STAGE_REVIEW.md) and [publication evidence](evidence/01-understand/task-01-009B.md).
 
-BB-01-010B accepted the [formal review](evidence/01-understand/task-01-010A.md) with warnings. The operator resolved UR-01 for planning, accepted UR-02's remaining uncertainty for transition, and carried UR-03 through UR-05 into Plan as obligations. See the [closure evidence](evidence/01-understand/task-01-010B.md) and [approved Understand handoff](docs/handoffs/01-understand.md). Stage 02 requires separate authorization.
+BB-01-010B accepted the [formal review](evidence/01-understand/task-01-010A.md) with warnings. The operator resolved UR-01 for planning, accepted UR-02's remaining uncertainty for transition, and carried UR-03 through UR-05 into Plan as obligations. The authorized merge commit integrated the approved stage history on `main`. See the [closure evidence](evidence/01-understand/task-01-010B.md) and [approved Understand handoff](docs/handoffs/01-understand.md). Stage 02 requires separate authorization.
 
 ## Schedule escalation
 
