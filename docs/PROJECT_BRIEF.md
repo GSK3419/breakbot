@@ -10,18 +10,32 @@ Solo developers, small development teams and AI-assisted developers are candidat
 
 Existing testing tools provide valuable automation capabilities, but developers may still need to configure checks, interpret findings, assemble reproduction evidence and create tests for newly discovered defects.
 
-## Proposed product
+## Provisional product direction
 
-BreakBot proposes to connect bounded website exploration, evidence-backed defect detection, reproducible bug reporting and regression test generation into a repeatable quality assurance workflow.
+BreakBot is a proposed evidence-first website QA engine. It would explore authorized websites within a defined scope, discover objectively detectable defects, capture reproducible technical evidence, and generate executable regression tests where feasible.
 
-The proposed product focuses on objectively detectable defects or behavior evaluated against explicit expectations. Comprehensive human quality assurance remains necessary.
+The proposal focuses on demonstrating that supported regression tests detect the intended defect and pass after correction. Broader human QA remains necessary. The [competitor analysis](research/COMPETITOR_ANALYSIS.md) explains the documented overlap and the open question of whether clearer evidence would add value.
 
 ## Proposed outcomes
 
 - Discover candidate website defects and distinguish confirmed failures from suspicions.
 - Capture the steps, conditions, and observations needed to reproduce confirmed failures.
 - Generate actionable bug reports and regression tests whose behavior can be verified.
-- Use BugLab, a proposed controlled website with deliberately introduced defects and clean control pages, to evaluate detection and false positives.
+- Use BugLab as a proposed supporting benchmark with known defects, corrected variants, and clean controls. Measure detection accuracy, evidence quality, and regression-test validity under controlled conditions.
+
+## Proposed regression verification principle
+
+A fully verified regression test would fail against defective behavior for the intended reason, pass unchanged against corrected behavior, and have recorded execution evidence for both runs. When corrected behavior is unavailable, the record can identify a reproduced defect. Full test verification remains pending. These principles are subject to feasibility and requirements approval.
+
+## Feasibility research candidates
+
+| Priority | Candidate checks |
+| --- | --- |
+| Core | Broken internal links, uncaught JavaScript exceptions, and broken image or resource loads. |
+| Optional | Horizontal viewport overflow and automated accessibility violations. |
+| Deferred | Complex form behavior, subjective visual design, business logic, authentication, and payment flows. |
+
+Feasibility research will assess reliable detection, evidence, and verification for these candidates. MVP requirements await approval. Security vulnerability scanning is outside the proposed initial scope.
 
 ## Questions to resolve
 

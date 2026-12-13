@@ -3,17 +3,17 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 01 · Understand, activated with operator approval on 5 December 2026 |
-| Latest task | BB-01-003 · Problem and User Discovery Documentation |
+| Latest task | BB-01-004 · Competitor and Market Research Documentation |
 | Current stage branch | `stage/01-understand` |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
-| BreakBot and BugLab | Proposed, subject to Understand-stage validation |
+| BreakBot and BugLab | Evidence-first defect-to-regression direction and supporting benchmark provisionally approved for investigation |
 | Problem discovery | Working problem definition approved. Secondary research provisionally approved for further investigation. |
 | Primary target audience | Undecided |
 | Independent user interviews | Deferred |
 | MVP scope, market demand and competitive originality | Open |
 | Application implementation | Has not started |
 | Architecture and technology stack | Undecided |
-| Understand target | 6 December 2026 |
+| Understand target | Original target of 6 December 2026 passed. Schedule recovery is at risk and Master Discovery review is pending. |
 | Workshop | 28 November 2026 |
 | Expected submission deadline | 28 December 2026 |
 | Internal submission target | 27 December 2026 |
@@ -22,5 +22,23 @@
 Stage 00 established repository governance, documentation, and evidence tracking. The Understand branch was created from the approved closure commit `5faeda651990dc87a5f849caa8102199612c9bdc`. See the [baseline verification](evidence/01-understand/task-01-001.md) and [stage activation evidence](evidence/01-understand/task-01-002.md).
 
 BB-01-003 recorded seven problem hypotheses, five candidate personas, and the source checks supporting continued investigation. See the [problem validation](docs/research/PROBLEM_VALIDATION.md), [user research](docs/research/USER_RESEARCH.md), and [task evidence](evidence/01-understand/task-01-003.md).
+
+BB-01-004 documented substantial competitor overlap and narrowed the proposed product direction. Defect-specific evidence remains an unvalidated opportunity. See the [competitor analysis](docs/research/COMPETITOR_ANALYSIS.md) and [task evidence](evidence/01-understand/task-01-004.md).
+
+## Schedule escalation
+
+The coordination chat proposed the following compressed dates in December 2026. The operator approved referring the proposal to Master Discovery. Review remains pending and the existing roadmap remains in effect.
+
+| Stage or milestone | Proposed dates |
+| --- | --- |
+| Understand | 13–14 December |
+| Plan | 14–15 December |
+| Build | 16–20 December |
+| Test | 21–22 December |
+| Review | 23 December |
+| Document | 24 December |
+| Ship | 25 December |
+| Automate | 26 December |
+| Internal submission | 27 December |
 
 See the [initialization handoff](docs/handoffs/00-initialization.md), [roadmap](docs/ROADMAP.md), [decision log](docs/DECISION_LOG.md), and [evidence index](evidence/EVIDENCE_INDEX.md).

@@ -19,3 +19,13 @@ Record significant decisions with a date, status, rationale, and approval refere
 | 2026-12-05 | Select architecture and technologies. | Deferred | BB-01-003 leaves these decisions to Plan and its approval process. |
 | 2026-12-05 | Make claims of market demand or competitive originality. | Deferred | BB-01-003 identifies both as unvalidated. |
 | 2026-12-05 | Defer independent user interviews and disclose the research limitations. | Approved | BB-01-003 approves the deferral. The [user research](research/USER_RESEARCH.md) records the resulting limits. |
+| 2026-12-13 | Continue investigating BreakBot after competitor review. | Approved | The operator reaffirmed investigation in BB-01-004. See the [alternatives](research/COMPETITOR_ANALYSIS.md#strategic-alternatives). |
+| 2026-12-13 | Reject claims that broad autonomous website QA is unique. | Approved | BB-01-004 found documented workflow overlap across several products. |
+| 2026-12-13 | Investigate an evidence-first defect-to-regression engine. | Proposed | BB-01-004 provisionally approves this product direction for investigation. Product approval remains open. |
+| 2026-12-13 | Investigate defect-specific regression verification. | Proposed | BB-01-004 provisionally approves same-test failure for the intended reason, corrected passing behavior, and execution evidence as a principle subject to feasibility and requirements approval. |
+| 2026-12-13 | Investigate BugLab as a supporting benchmark. | Proposed | BB-01-004 provisionally approves evaluating known defects, corrected variants, and clean controls. |
+| 2026-12-13 | Reuse mature testing infrastructure where appropriate. | Approved | BB-01-004 establishes the reuse principle. Tool selection remains open. |
+| 2026-12-13 | Select the primary target audience. | Deferred | BB-01-004 reaffirms that the primary audience is undecided. |
+| 2026-12-13 | Focus feasibility research on objectively detectable defects. | Approved | BB-01-004 prioritizes candidate checks for research. MVP requirements remain open. |
+| 2026-12-13 | Make claims of competitive superiority. | Deferred | BB-01-004 documents overlap. Comparative performance remains unmeasured. |
+| 2026-12-13 | Adopt a compressed delivery schedule. | Proposed | BB-01-004 records operator approval to refer the [proposal](../PROJECT_STATUS.md#schedule-escalation) to Master Discovery. Schedule approval remains pending. |

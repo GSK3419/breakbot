@@ -12,7 +12,7 @@ The Stage 01 ChatGPT coordination chat conducted this secondary research on 5 De
 | H-04 | Existing automated tests primarily verify anticipated behavior. | **Partially supported as a working hypothesis.** S09 and S12 illustrate scripted and recorded checks. The references do not establish prevalence or characterize existing discovery and exploratory tools. |
 | H-05 | Incomplete bug reports create reproduction and investigation effort. | **Strongly supported** at the general software engineering level. S04, S05, and S06 document the importance of reproduction information and the problems caused by missing or inaccurate details. |
 | H-06 | Creating regression tests for discovered defects requires additional engineering effort. | **Partially supported.** S04 documents difficulty supplying test cases. S12 illustrates recording as one way to begin test authoring. The sources do not quantify incremental regression-test effort or establish BreakBot-specific savings. |
-| H-07 | Existing tools inadequately connect discovery, evidence, reporting, and regression verification. | **Unvalidated.** Competitor research is needed to determine whether a gap exists. |
+| H-07 | Existing tools inadequately connect discovery, evidence, reporting, and regression verification. | **Broad hypothesis weakened on 13 December 2026.** Previously unvalidated. Competitor documentation shows substantial workflow overlap, including defect-specific reruns and regression promotion in Hercules. Transparent verification artifacts and measurable evidence quality remain an unvalidated opportunity. See the [competitor analysis](COMPETITOR_ANALYSIS.md#findings-that-affect-the-decision). |
 
 ## Findings
 
