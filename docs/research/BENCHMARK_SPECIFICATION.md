@@ -1,6 +1,6 @@
 # BugLab benchmark specification
 
-BB-01-006 specifies BugLab as the primary controlled benchmark for BreakBot. The benchmark will measure detection, reproduction, evidence quality, regression validity, and operational behavior using known local cases. Implementation and execution are future work. The three defect categories remain provisional pending BB-01-007. Apply the [evaluation methodology](EVALUATION_METHODOLOGY.md).
+BB-01-006 specifies BugLab as the primary controlled benchmark for BreakBot. The benchmark will measure detection, reproduction, evidence quality, regression validity, and operational behavior using known local cases. Implementation and execution are future work. BB-01-007 approved the three [defect categories](../REQUIREMENTS.md#supported-defect-definitions). BB-01-008 activated the 18-case minimum planning baseline and retained 30 cases as a conditional enhancement. Apply the [evaluation methodology](EVALUATION_METHODOLOGY.md).
 
 ## Target and fallback
 

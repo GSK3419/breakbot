@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 01 · Understand, activated with operator approval on 5 December 2026 |
-| Latest task | BB-01-008 · Viability Assessment and Decision Gate |
+| Latest task | BB-01-009A · Understand-stage Final Audit and Handoff |
 | Current stage branch | `stage/01-understand` |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -16,8 +16,9 @@
 | Feasibility | All three controlled defect categories supported by paired runs. BB-01-005A and BB-01-005B accepted with warnings. |
 | Evaluation methodology | BB-01-006 accepted with warnings. Provisional 30-case target and approved 18-case fallback. |
 | Product requirements | BB-01-007 accepted with warnings. Definition of Done and numerical release thresholds remain provisional. |
-| Viability decision | Conditional GO for preparation. BB-01-008 ready for coordination acceptance. |
-| Engineering budget | 70 gross hours, 14 protected contingency hours, and 56 planned hours. Minimum expected effort is 55 hours. |
+| Viability decision | Conditional GO for preparation. BB-01-008 accepted with warnings. |
+| Understand review | Local audit performed and handoff prepared. BB-01-009A ready for coordination review. Remote stage review and closure approval pending. |
+| Engineering budget | 70 gross hours, 14 protected contingency hours, and 56 planned hours. Minimum expected effort is 55 hours. Actual remaining capacity requires reconciliation. |
 | Financial target | Zero additional paid infrastructure expenditure. |
 | Experimental technology candidates | Direct CDP and Playwright retained for comparison during Plan |
 | Application implementation | Has not started |
@@ -43,6 +44,8 @@ BB-01-006 specified the evaluation protocol, integrity gates, benchmark inventor
 BB-01-007 recorded the approved product identity, audience, delivery fallback, and requirements. Stage 01 remains active. See the [project brief](docs/PROJECT_BRIEF.md), [requirements](docs/REQUIREMENTS.md), and [task evidence](evidence/01-understand/task-01-007.md).
 
 BB-01-008 recorded the Conditional GO, active delivery baseline, capacity and cost constraints, and revised schedule proposal. L02 now requires a missing relative destination returning HTTP 404. See the [viability assessment](docs/research/VIABILITY_ASSESSMENT.md), [benchmark specification](docs/research/BENCHMARK_SPECIFICATION.md), and [task evidence](evidence/01-understand/task-01-008.md).
+
+BB-01-009A reconciled the requirements and historical spike, corrected stale README and benchmark introduction wording, and prepared the Plan handoff. Stage 01 remains active. Remote review preparation is pending separate authorization. Stage 02 entry still requires explicit approval, a verified merged baseline, and disposition of schedule, competition instructions, and remaining capacity. See the [audit](docs/research/UNDERSTAND_STAGE_REVIEW.md), [Plan handoff](docs/handoffs/01-understand.md), and [task evidence](evidence/01-understand/task-01-009A.md).
 
 ## Schedule escalation
 
