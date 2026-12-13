@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 01 · Understand, activated with operator approval on 5 December 2026 |
-| Latest task | BB-01-005B · Final Technical Feasibility Synthesis |
+| Latest task | BB-01-006 · Evaluation Methodology and Benchmark Specification |
 | Current stage branch | `stage/01-understand` |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first defect-to-regression direction and supporting benchmark provisionally approved for investigation |
@@ -11,7 +11,8 @@
 | Primary target audience | Undecided |
 | Independent user interviews | Deferred |
 | MVP scope, market demand and competitive originality | Open |
-| Feasibility | All three controlled defect categories supported by paired runs. BB-01-005A accepted with warnings. BB-01-005 is ready for coordination acceptance. |
+| Feasibility | All three controlled defect categories supported by paired runs. BB-01-005A and BB-01-005B accepted with warnings. |
+| Evaluation methodology | BB-01-006 ready for coordination acceptance. Documented provisional 30-case target and approved 18-case fallback. |
 | Experimental technology candidates | Direct CDP and Playwright retained for comparison during Plan |
 | Application implementation | Has not started |
 | Architecture and technology stack | Undecided |
@@ -30,6 +31,8 @@ BB-01-004 documented substantial competitor overlap and narrowed the proposed pr
 BB-01-005A detected and independently reproduced three fixture defects, generated tests from the findings, and recorded nine intended failures and nine corrected passes. The evidence supports controlled fixture feasibility. Production behavior remains unevaluated. See the [spike evidence](evidence/01-understand/task-01-005A.md).
 
 BB-01-005B reconciled the spike records and documented the approved engineering principles, provisional candidates, and open risks. Stage 01 remains active. See the [technical feasibility synthesis](docs/research/FEASIBILITY.md), [risk register](docs/research/RISK_REGISTER.md), and [task evidence](evidence/01-understand/task-01-005B.md).
+
+BB-01-006 specified the evaluation protocol, integrity gates, benchmark inventory, and comparative plan. Benchmark implementation and measurements are future work. See the [evaluation methodology](docs/research/EVALUATION_METHODOLOGY.md), [benchmark specification](docs/research/BENCHMARK_SPECIFICATION.md), and [task evidence](evidence/01-understand/task-01-006.md).
 
 ## Schedule escalation
 
