@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
-| Latest task | BB-02-005 · BugLab Benchmark Design and Evaluation Methodology |
+| Latest task | BB-02-006 · Test Strategy and Requirements Traceability |
 | Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -68,6 +68,8 @@ The operator confirmed that Master Discovery's decision remains pending and no p
 BB-02-004 remains limited to platform-independent data contracts and CLI planning. UR-03 remains Proposed. UR-05 remains open and blocks Stage 03. BB-02-003B remains unauthorized. This coordination record establishes no architecture approval or feasibility result. Provisioning, paid services, security experiments, release-platform changes and Build activation remain unauthorized. [Proposed contract](docs/DATA_CONTRACTS_AND_CLI.md) · [Coordination and validation evidence](evidence/02-plan/task-02-004.md)
 
 The operator accepted BB-02-004 with warnings. BB-02-005 proposes the detailed 18-case BugLab inventory and evaluation specification, with all three approved categories, 12 additional corrected variants, eight separate negative challenges and the focused Codex comparison. Existing formulas and mandatory integrity gates are preserved. UR-04 remains open pending explicit approval of scoring, applicability and denominator rules before protocol freeze. UR-03 remains Proposed, UR-05 remains open and blocks Stage 03, and BB-02-003B remains unauthorized. No fixture development, benchmark runs or security feasibility tests occurred. Master Discovery's environment decision remains pending and the conditional Windows release direction still applies. [Benchmark proposal](docs/BENCHMARK_DESIGN.md) · [Evaluation specification](docs/EVALUATION_SPECIFICATION.md) · [Task evidence](evidence/02-plan/task-02-005.md)
+
+The operator accepted BB-02-005 with warnings. BB-02-006 maps all 76 approved requirements and A01–A10 to proposed tests, required evidence and lifecycle validation roles. No product checks were executed. UR-03 remains Proposed, UR-04 remains open pending operator approval, UR-05 blocks Stage 03, and BB-02-003B remains unauthorized. Master Discovery's environment decision and UR-02 eligibility remain pending. The conditional Windows release direction, protected 14-hour contingency and 27 December internal submission target continue to apply. [Test strategy](docs/TEST_STRATEGY.md) · [Traceability](docs/REQUIREMENTS_TRACEABILITY.md) · [Task evidence](evidence/02-plan/task-02-006.md)
 
 ## Schedule escalation
 
