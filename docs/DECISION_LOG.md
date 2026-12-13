@@ -75,3 +75,19 @@ Record significant decisions with a date, status, rationale, and approval refere
 | 2026-12-13 | Use a per-run filesystem store with validated records and JSON and Markdown exports. | Proposed | BB-02-002 compares SQLite and service storage. Local exports favor a scoped file store with staged writes and explicit completion. Schema, retention and redaction remain open for detailed design. [Stack comparison](TECH_STACK.md#stack-comparison) |
 | 2026-12-13 | Host BugLab fixtures on loopback and enforce evaluator-only manifests and scoring. | Proposed | BB-02-002 compares hosted or framework-based fixtures with a small Node HTTP host. Local hosting aids repeatability. The topology and manifest isolation need validation in the supported security environment. [Architecture](ARCHITECTURE.md#components-and-dependencies) |
 | 2026-12-13 | Propose a versioned runnable Node CLI, Windows release validation, and GitHub Actions smoke checks. | Proposed | BB-02-002 compares binary bundling and local-only checks. The proposal leaves other platforms and the demo conditional. Clean installation, dependency licensing, runner coverage and official eligibility remain open. [Stack comparison](TECH_STACK.md#stack-comparison) |
+
+## BB-02-003 operator dispositions
+
+References BB-02-002/1 through /7 identify the seven proposal rows above in order. Their original rationales, risks and alternatives remain part of the record.
+
+| Date | Reference and decision | Status | Basis and remaining gate |
+| --- | --- | --- | --- |
+| 2026-12-13 | BB-02-002/1 · Modular local CLI with controller and supervised worker | Approved | Explicit operator approval in BB-02-003. The details of process and network enforcement are separate. |
+| 2026-12-13 | BB-02-002/2 · Strict TypeScript compiled to JavaScript on supported Node.js LTS, native argument parsing and `node:test` | Approved | Explicit operator approval in BB-02-003. Exact versions and clean setup belong to release planning. |
+| 2026-12-13 | BB-02-002/3 · Playwright with managed Chromium | Conditionally approved | Operator requires satisfactory independent network enforcement, isolation, cancellation and resource boundaries. Gate open. |
+| 2026-12-13 | BB-02-002/4 · Trusted deterministic templates and supervised paired verification | Approved | Explicit operator approval in BB-02-003. Detailed execution semantics remain Proposed. |
+| 2026-12-13 | BB-02-002/5 · Versioned filesystem artifacts, validated records, JSON and Markdown exports | Approved | Explicit operator approval in BB-02-003. Exact schema and dependency choices remain open. |
+| 2026-12-13 | BB-02-002/6 · Loopback BugLab fixtures and evaluator-owned manifests and scoring | Conditionally approved | Operator requires authorized fixture topology and evaluator-only ground truth. Gate open. |
+| 2026-12-13 | BB-02-002/7 · Versioned runnable CLI, Windows installation validation and GitHub Actions | Conditionally approved | Operator requires competition eligibility and release validation. Gate open. |
+| 2026-12-13 | BB-02-003/1 · Assess an isolated Windows lab, independently confined broker and supervised process group | Proposed | Requires separate approval for the feasibility experiment, verified scope and resource controls, and operator approval of any product mechanism. [Security design](SECURITY_DESIGN.md) |
+| 2026-12-13 | BB-02-003/2 · Use explicit readiness, attempt and pair classifications | Proposed | Separates UR-03 execution results from pair integrity and defines readiness for UR-05. Operator review and acceptance work remain due. [Execution semantics](REGRESSION_SEMANTICS.md) |

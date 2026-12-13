@@ -1,6 +1,6 @@
 # BreakBot technology stack proposal
 
-**Status: Proposed · BB-02-002 · 13 December 2026.** Operator approval is pending. Technical documentation establishes upstream capabilities. Project evidence is limited to the existing direct CDP spike. This comparison included no new browser runs, installations, or compatibility measurements. [Architecture proposal](ARCHITECTURE.md) · [Feasibility](research/FEASIBILITY.md)
+**Status · 13 December 2026.** BB-02-003 approved strict TypeScript on supported Node.js LTS, native argument parsing, `node:test`, deterministic templates and supervised pairs, and validated filesystem artifacts with JSON and Markdown exports. Playwright with managed Chromium, BugLab topology, and the runnable release and CI remain conditional. Tool versions, runtime schema tooling and security mechanisms remain proposals. The remainder preserves the BB-02-002 comparison. Project browser evidence is limited to the existing direct CDP spike. [Operator dispositions](DECISION_LOG.md#bb-02-003-operator-dispositions) · [Security feasibility](SECURITY_DESIGN.md) · [Architecture](ARCHITECTURE.md) · [Feasibility](research/FEASIBILITY.md)
 
 ## Stack comparison
 
