@@ -1,0 +1,1406 @@
+{
+  "startedAt": "2026-12-13T09:15:04.219Z",
+  "environment": {
+    "node": "v26.13.1",
+    "platform": "win32",
+    "architecture": "x64",
+    "browser": "Chrome/158.0.8127.108"
+  },
+  "configuration": {
+    "exceptionWindowMs": 250,
+    "imageWindowMs": 800,
+    "attemptsPerVariant": 3,
+    "automaticRetries": 0
+  },
+  "detection": [
+    {
+      "observation": {
+        "path": "/links",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": true,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [],
+        "consoleEvents": [],
+        "links": [
+          {
+            "id": "guide",
+            "index": 0,
+            "text": "Guide",
+            "sourceDestination": "/missing-guide",
+            "state": "http-error",
+            "status": 404,
+            "destination": "/missing-guide",
+            "chain": [
+              {
+                "path": "/missing-guide",
+                "status": 404
+              }
+            ]
+          }
+        ],
+        "images": []
+      },
+      "findings": [
+        {
+          "category": "link",
+          "path": "/links",
+          "locator": {
+            "id": "guide",
+            "index": 0,
+            "text": "Guide"
+          },
+          "signature": {
+            "status": 404,
+            "destination": "/missing-guide"
+          }
+        }
+      ],
+      "durationMs": 470
+    },
+    {
+      "observation": {
+        "path": "/images",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": true,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [],
+        "consoleEvents": [],
+        "links": [],
+        "images": [
+          {
+            "index": 0,
+            "id": "product",
+            "alt": "Product",
+            "resource": "/missing-image",
+            "complete": true,
+            "width": 0,
+            "decoded": "rejected",
+            "status": 404,
+            "networkFailure": null,
+            "responseMs": 3,
+            "state": "broken"
+          }
+        ]
+      },
+      "findings": [
+        {
+          "category": "image",
+          "path": "/images",
+          "locator": {
+            "id": "product",
+            "index": 0,
+            "alt": "Product"
+          },
+          "signature": {
+            "resource": "/missing-image",
+            "status": 404,
+            "decoded": "rejected"
+          }
+        }
+      ],
+      "durationMs": 426
+    },
+    {
+      "observation": {
+        "path": "/startup",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": false,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [
+          {
+            "message": "Error: Fixture initialization exception",
+            "script": "/startup.js",
+            "stack": [
+              {
+                "script": "/startup.js",
+                "line": 1,
+                "column": 7
+              }
+            ]
+          }
+        ],
+        "consoleEvents": [],
+        "links": [],
+        "images": []
+      },
+      "findings": [
+        {
+          "category": "exception",
+          "path": "/startup",
+          "signature": {
+            "message": "Error: Fixture initialization exception",
+            "script": "/startup.js"
+          }
+        }
+      ],
+      "durationMs": 426
+    }
+  ],
+  "reproduction": [
+    {
+      "record": {
+        "category": "link",
+        "path": "/links",
+        "locator": {
+          "id": "guide",
+          "index": 0,
+          "text": "Guide"
+        },
+        "signature": {
+          "status": 404,
+          "destination": "/missing-guide"
+        },
+        "id": "D1"
+      },
+      "reproduced": true,
+      "observation": {
+        "path": "/links",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": true,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [],
+        "consoleEvents": [],
+        "links": [
+          {
+            "id": "guide",
+            "index": 0,
+            "text": "Guide",
+            "sourceDestination": "/missing-guide",
+            "state": "http-error",
+            "status": 404,
+            "destination": "/missing-guide",
+            "chain": [
+              {
+                "path": "/missing-guide",
+                "status": 404
+              }
+            ]
+          }
+        ],
+        "images": []
+      },
+      "findings": [
+        {
+          "category": "link",
+          "path": "/links",
+          "locator": {
+            "id": "guide",
+            "index": 0,
+            "text": "Guide"
+          },
+          "signature": {
+            "status": 404,
+            "destination": "/missing-guide"
+          }
+        }
+      ],
+      "durationMs": 415
+    },
+    {
+      "record": {
+        "category": "image",
+        "path": "/images",
+        "locator": {
+          "id": "product",
+          "index": 0,
+          "alt": "Product"
+        },
+        "signature": {
+          "resource": "/missing-image",
+          "status": 404,
+          "decoded": "rejected"
+        },
+        "id": "D2"
+      },
+      "reproduced": true,
+      "observation": {
+        "path": "/images",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": true,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [],
+        "consoleEvents": [],
+        "links": [],
+        "images": [
+          {
+            "index": 0,
+            "id": "product",
+            "alt": "Product",
+            "resource": "/missing-image",
+            "complete": true,
+            "width": 0,
+            "decoded": "rejected",
+            "status": 404,
+            "networkFailure": null,
+            "responseMs": 3,
+            "state": "broken"
+          }
+        ]
+      },
+      "findings": [
+        {
+          "category": "image",
+          "path": "/images",
+          "locator": {
+            "id": "product",
+            "index": 0,
+            "alt": "Product"
+          },
+          "signature": {
+            "resource": "/missing-image",
+            "status": 404,
+            "decoded": "rejected"
+          }
+        }
+      ],
+      "durationMs": 432
+    },
+    {
+      "record": {
+        "category": "exception",
+        "path": "/startup",
+        "signature": {
+          "message": "Error: Fixture initialization exception",
+          "script": "/startup.js"
+        },
+        "id": "D3"
+      },
+      "reproduced": true,
+      "observation": {
+        "path": "/startup",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": false,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [
+          {
+            "message": "Error: Fixture initialization exception",
+            "script": "/startup.js",
+            "stack": [
+              {
+                "script": "/startup.js",
+                "line": 1,
+                "column": 7
+              }
+            ]
+          }
+        ],
+        "consoleEvents": [],
+        "links": [],
+        "images": []
+      },
+      "findings": [
+        {
+          "category": "exception",
+          "path": "/startup",
+          "signature": {
+            "message": "Error: Fixture initialization exception",
+            "script": "/startup.js"
+          }
+        }
+      ],
+      "durationMs": 429
+    }
+  ],
+  "cleanControls": [
+    {
+      "observation": {
+        "path": "/links",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": true,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [],
+        "consoleEvents": [],
+        "links": [
+          {
+            "id": "guide",
+            "index": 0,
+            "text": "Guide",
+            "sourceDestination": "/redirect-guide",
+            "state": "healthy",
+            "status": 200,
+            "destination": "/guide",
+            "chain": [
+              {
+                "path": "/redirect-guide",
+                "status": 302
+              },
+              {
+                "path": "/guide",
+                "status": 200
+              }
+            ]
+          }
+        ],
+        "images": []
+      },
+      "findings": [],
+      "durationMs": 482
+    },
+    {
+      "observation": {
+        "path": "/images",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": true,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [],
+        "consoleEvents": [],
+        "links": [],
+        "images": [
+          {
+            "index": 0,
+            "id": "product",
+            "alt": "Product",
+            "resource": "/product.svg",
+            "complete": true,
+            "width": 30,
+            "decoded": "decoded",
+            "status": 200,
+            "networkFailure": null,
+            "responseMs": 406,
+            "state": "healthy"
+          }
+        ]
+      },
+      "findings": [],
+      "durationMs": 575
+    },
+    {
+      "observation": {
+        "path": "/startup",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": true,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [],
+        "consoleEvents": [
+          {
+            "type": "info",
+            "message": "Fixture initialized"
+          }
+        ],
+        "links": [],
+        "images": []
+      },
+      "findings": [],
+      "durationMs": 446
+    }
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "record": {
+        "category": "link",
+        "path": "/links",
+        "locator": {
+          "id": "guide",
+          "index": 0,
+          "text": "Guide"
+        },
+        "signature": {
+          "status": 404,
+          "destination": "/missing-guide"
+        },
+        "id": "D1"
+      },
+      "source": "import { runRegression } from '../regression.mjs';\n\nexport const spec = {\n  \"id\": \"D1\",\n  \"category\": \"link\",\n  \"path\": \"/links\",\n  \"locator\": {\n    \"id\": \"guide\",\n    \"index\": 0,\n    \"text\": \"Guide\"\n  },\n  \"signature\": {\n    \"status\": 404,\n    \"destination\": \"/missing-guide\"\n  },\n  \"expectedAssertion\": \"The observed source anchor is available and its current same-origin destination returns 2xx.\"\n};\nexport const run = (browser, origin) => runRegression(spec, browser, origin);\n",
+      "sourceChecksum": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+      "runs": [
+        {
+          "defectId": "D1",
+          "category": "link",
+          "testId": "T1",
+          "sourceChecksum": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "sourceChecksumAfter": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "variant": "defective",
+          "attempt": 1,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:07.283Z",
+          "expectedAssertion": "The observed source anchor is available and its current same-origin destination returns 2xx.",
+          "outcome": "intended-assertion-failure",
+          "failureReason": "Observed link defect signature {\"status\":404,\"destination\":\"/missing-guide\"}",
+          "intendedFailureMatch": true,
+          "durationMs": 462,
+          "evidenceReference": "T1/defective/1",
+          "evidence": {
+            "path": "/links",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [
+              {
+                "id": "guide",
+                "index": 0,
+                "text": "Guide",
+                "sourceDestination": "/missing-guide",
+                "state": "http-error",
+                "status": 404,
+                "destination": "/missing-guide",
+                "chain": [
+                  {
+                    "path": "/missing-guide",
+                    "status": 404
+                  }
+                ]
+              }
+            ],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D1",
+          "category": "link",
+          "testId": "T1",
+          "sourceChecksum": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "sourceChecksumAfter": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "variant": "defective",
+          "attempt": 2,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:07.745Z",
+          "expectedAssertion": "The observed source anchor is available and its current same-origin destination returns 2xx.",
+          "outcome": "intended-assertion-failure",
+          "failureReason": "Observed link defect signature {\"status\":404,\"destination\":\"/missing-guide\"}",
+          "intendedFailureMatch": true,
+          "durationMs": 448,
+          "evidenceReference": "T1/defective/2",
+          "evidence": {
+            "path": "/links",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [
+              {
+                "id": "guide",
+                "index": 0,
+                "text": "Guide",
+                "sourceDestination": "/missing-guide",
+                "state": "http-error",
+                "status": 404,
+                "destination": "/missing-guide",
+                "chain": [
+                  {
+                    "path": "/missing-guide",
+                    "status": 404
+                  }
+                ]
+              }
+            ],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D1",
+          "category": "link",
+          "testId": "T1",
+          "sourceChecksum": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "sourceChecksumAfter": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "variant": "defective",
+          "attempt": 3,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:08.192Z",
+          "expectedAssertion": "The observed source anchor is available and its current same-origin destination returns 2xx.",
+          "outcome": "intended-assertion-failure",
+          "failureReason": "Observed link defect signature {\"status\":404,\"destination\":\"/missing-guide\"}",
+          "intendedFailureMatch": true,
+          "durationMs": 433,
+          "evidenceReference": "T1/defective/3",
+          "evidence": {
+            "path": "/links",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [
+              {
+                "id": "guide",
+                "index": 0,
+                "text": "Guide",
+                "sourceDestination": "/missing-guide",
+                "state": "http-error",
+                "status": 404,
+                "destination": "/missing-guide",
+                "chain": [
+                  {
+                    "path": "/missing-guide",
+                    "status": 404
+                  }
+                ]
+              }
+            ],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D1",
+          "category": "link",
+          "testId": "T1",
+          "sourceChecksum": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "sourceChecksumAfter": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "variant": "corrected",
+          "attempt": 1,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:08.625Z",
+          "expectedAssertion": "The observed source anchor is available and its current same-origin destination returns 2xx.",
+          "outcome": "pass",
+          "failureReason": null,
+          "intendedFailureMatch": false,
+          "durationMs": 407,
+          "evidenceReference": "T1/corrected/1",
+          "evidence": {
+            "path": "/links",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [
+              {
+                "id": "guide",
+                "index": 0,
+                "text": "Guide",
+                "sourceDestination": "/guide",
+                "state": "healthy",
+                "status": 200,
+                "destination": "/guide",
+                "chain": [
+                  {
+                    "path": "/guide",
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D1",
+          "category": "link",
+          "testId": "T1",
+          "sourceChecksum": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "sourceChecksumAfter": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "variant": "corrected",
+          "attempt": 2,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:09.032Z",
+          "expectedAssertion": "The observed source anchor is available and its current same-origin destination returns 2xx.",
+          "outcome": "pass",
+          "failureReason": null,
+          "intendedFailureMatch": false,
+          "durationMs": 434,
+          "evidenceReference": "T1/corrected/2",
+          "evidence": {
+            "path": "/links",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [
+              {
+                "id": "guide",
+                "index": 0,
+                "text": "Guide",
+                "sourceDestination": "/guide",
+                "state": "healthy",
+                "status": 200,
+                "destination": "/guide",
+                "chain": [
+                  {
+                    "path": "/guide",
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D1",
+          "category": "link",
+          "testId": "T1",
+          "sourceChecksum": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "sourceChecksumAfter": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+          "variant": "corrected",
+          "attempt": 3,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:09.466Z",
+          "expectedAssertion": "The observed source anchor is available and its current same-origin destination returns 2xx.",
+          "outcome": "pass",
+          "failureReason": null,
+          "intendedFailureMatch": false,
+          "durationMs": 439,
+          "evidenceReference": "T1/corrected/3",
+          "evidence": {
+            "path": "/links",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [
+              {
+                "id": "guide",
+                "index": 0,
+                "text": "Guide",
+                "sourceDestination": "/guide",
+                "state": "healthy",
+                "status": 200,
+                "destination": "/guide",
+                "chain": [
+                  {
+                    "path": "/guide",
+                    "status": 200
+                  }
+                ]
+              }
+            ],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        }
+      ],
+      "finalClassification": "regression-verified"
+    },
+    {
+      "id": "T2",
+      "record": {
+        "category": "image",
+        "path": "/images",
+        "locator": {
+          "id": "product",
+          "index": 0,
+          "alt": "Product"
+        },
+        "signature": {
+          "resource": "/missing-image",
+          "status": 404,
+          "decoded": "rejected"
+        },
+        "id": "D2"
+      },
+      "source": "import { runRegression } from '../regression.mjs';\n\nexport const spec = {\n  \"id\": \"D2\",\n  \"category\": \"image\",\n  \"path\": \"/images\",\n  \"locator\": {\n    \"id\": \"product\",\n    \"index\": 0,\n    \"alt\": \"Product\"\n  },\n  \"signature\": {\n    \"resource\": \"/missing-image\",\n    \"status\": 404,\n    \"decoded\": \"rejected\"\n  },\n  \"expectedAssertion\": \"The observed image element loads and decodes a successful resource with positive intrinsic width.\"\n};\nexport const run = (browser, origin) => runRegression(spec, browser, origin);\n",
+      "sourceChecksum": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+      "runs": [
+        {
+          "defectId": "D2",
+          "category": "image",
+          "testId": "T2",
+          "sourceChecksum": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "sourceChecksumAfter": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "variant": "defective",
+          "attempt": 1,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:10.484Z",
+          "expectedAssertion": "The observed image element loads and decodes a successful resource with positive intrinsic width.",
+          "outcome": "intended-assertion-failure",
+          "failureReason": "Observed image defect signature {\"resource\":\"/missing-image\",\"status\":404,\"decoded\":\"rejected\"}",
+          "intendedFailureMatch": true,
+          "durationMs": 442,
+          "evidenceReference": "T2/defective/1",
+          "evidence": {
+            "path": "/images",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [],
+            "images": [
+              {
+                "index": 0,
+                "id": "product",
+                "alt": "Product",
+                "resource": "/missing-image",
+                "complete": true,
+                "width": 0,
+                "decoded": "rejected",
+                "status": 404,
+                "networkFailure": null,
+                "responseMs": 3,
+                "state": "broken"
+              }
+            ]
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D2",
+          "category": "image",
+          "testId": "T2",
+          "sourceChecksum": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "sourceChecksumAfter": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "variant": "defective",
+          "attempt": 2,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:10.926Z",
+          "expectedAssertion": "The observed image element loads and decodes a successful resource with positive intrinsic width.",
+          "outcome": "intended-assertion-failure",
+          "failureReason": "Observed image defect signature {\"resource\":\"/missing-image\",\"status\":404,\"decoded\":\"rejected\"}",
+          "intendedFailureMatch": true,
+          "durationMs": 409,
+          "evidenceReference": "T2/defective/2",
+          "evidence": {
+            "path": "/images",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [],
+            "images": [
+              {
+                "index": 0,
+                "id": "product",
+                "alt": "Product",
+                "resource": "/missing-image",
+                "complete": true,
+                "width": 0,
+                "decoded": "rejected",
+                "status": 404,
+                "networkFailure": null,
+                "responseMs": 3,
+                "state": "broken"
+              }
+            ]
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D2",
+          "category": "image",
+          "testId": "T2",
+          "sourceChecksum": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "sourceChecksumAfter": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "variant": "defective",
+          "attempt": 3,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:11.334Z",
+          "expectedAssertion": "The observed image element loads and decodes a successful resource with positive intrinsic width.",
+          "outcome": "intended-assertion-failure",
+          "failureReason": "Observed image defect signature {\"resource\":\"/missing-image\",\"status\":404,\"decoded\":\"rejected\"}",
+          "intendedFailureMatch": true,
+          "durationMs": 454,
+          "evidenceReference": "T2/defective/3",
+          "evidence": {
+            "path": "/images",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [],
+            "images": [
+              {
+                "index": 0,
+                "id": "product",
+                "alt": "Product",
+                "resource": "/missing-image",
+                "complete": true,
+                "width": 0,
+                "decoded": "rejected",
+                "status": 404,
+                "networkFailure": null,
+                "responseMs": 5,
+                "state": "broken"
+              }
+            ]
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D2",
+          "category": "image",
+          "testId": "T2",
+          "sourceChecksum": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "sourceChecksumAfter": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "variant": "corrected",
+          "attempt": 1,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:11.789Z",
+          "expectedAssertion": "The observed image element loads and decodes a successful resource with positive intrinsic width.",
+          "outcome": "pass",
+          "failureReason": null,
+          "intendedFailureMatch": false,
+          "durationMs": 432,
+          "evidenceReference": "T2/corrected/1",
+          "evidence": {
+            "path": "/images",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [],
+            "images": [
+              {
+                "index": 0,
+                "id": "product",
+                "alt": "Product",
+                "resource": "/product.svg",
+                "complete": true,
+                "width": 30,
+                "decoded": "decoded",
+                "status": 200,
+                "networkFailure": null,
+                "responseMs": 5,
+                "state": "healthy"
+              }
+            ]
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D2",
+          "category": "image",
+          "testId": "T2",
+          "sourceChecksum": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "sourceChecksumAfter": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "variant": "corrected",
+          "attempt": 2,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:12.221Z",
+          "expectedAssertion": "The observed image element loads and decodes a successful resource with positive intrinsic width.",
+          "outcome": "pass",
+          "failureReason": null,
+          "intendedFailureMatch": false,
+          "durationMs": 496,
+          "evidenceReference": "T2/corrected/2",
+          "evidence": {
+            "path": "/images",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [],
+            "images": [
+              {
+                "index": 0,
+                "id": "product",
+                "alt": "Product",
+                "resource": "/product.svg",
+                "complete": true,
+                "width": 30,
+                "decoded": "decoded",
+                "status": 200,
+                "networkFailure": null,
+                "responseMs": 5,
+                "state": "healthy"
+              }
+            ]
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D2",
+          "category": "image",
+          "testId": "T2",
+          "sourceChecksum": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "sourceChecksumAfter": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+          "variant": "corrected",
+          "attempt": 3,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:12.717Z",
+          "expectedAssertion": "The observed image element loads and decodes a successful resource with positive intrinsic width.",
+          "outcome": "pass",
+          "failureReason": null,
+          "intendedFailureMatch": false,
+          "durationMs": 499,
+          "evidenceReference": "T2/corrected/3",
+          "evidence": {
+            "path": "/images",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [],
+            "images": [
+              {
+                "index": 0,
+                "id": "product",
+                "alt": "Product",
+                "resource": "/product.svg",
+                "complete": true,
+                "width": 30,
+                "decoded": "decoded",
+                "status": 200,
+                "networkFailure": null,
+                "responseMs": 7,
+                "state": "healthy"
+              }
+            ]
+          },
+          "finalClassification": "regression-verified"
+        }
+      ],
+      "finalClassification": "regression-verified"
+    },
+    {
+      "id": "T3",
+      "record": {
+        "category": "exception",
+        "path": "/startup",
+        "signature": {
+          "message": "Error: Fixture initialization exception",
+          "script": "/startup.js"
+        },
+        "id": "D3"
+      },
+      "source": "import { runRegression } from '../regression.mjs';\n\nexport const spec = {\n  \"id\": \"D3\",\n  \"category\": \"exception\",\n  \"path\": \"/startup\",\n  \"signature\": {\n    \"message\": \"Error: Fixture initialization exception\",\n    \"script\": \"/startup.js\"\n  },\n  \"expectedAssertion\": \"The main region is available, the identified exception is absent during the observation window, and initialization is healthy.\"\n};\nexport const run = (browser, origin) => runRegression(spec, browser, origin);\n",
+      "sourceChecksum": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+      "runs": [
+        {
+          "defectId": "D3",
+          "category": "exception",
+          "testId": "T3",
+          "sourceChecksum": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "sourceChecksumAfter": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "variant": "defective",
+          "attempt": 1,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:14.679Z",
+          "expectedAssertion": "The main region is available, the identified exception is absent during the observation window, and initialization is healthy.",
+          "outcome": "intended-assertion-failure",
+          "failureReason": "Observed exception: Error: Fixture initialization exception",
+          "intendedFailureMatch": true,
+          "durationMs": 530,
+          "evidenceReference": "T3/defective/1",
+          "evidence": {
+            "path": "/startup",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": false,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [
+              {
+                "message": "Error: Fixture initialization exception",
+                "script": "/startup.js",
+                "stack": [
+                  {
+                    "script": "/startup.js",
+                    "line": 1,
+                    "column": 7
+                  }
+                ]
+              }
+            ],
+            "consoleEvents": [],
+            "links": [],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D3",
+          "category": "exception",
+          "testId": "T3",
+          "sourceChecksum": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "sourceChecksumAfter": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "variant": "defective",
+          "attempt": 2,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:15.209Z",
+          "expectedAssertion": "The main region is available, the identified exception is absent during the observation window, and initialization is healthy.",
+          "outcome": "intended-assertion-failure",
+          "failureReason": "Observed exception: Error: Fixture initialization exception",
+          "intendedFailureMatch": true,
+          "durationMs": 502,
+          "evidenceReference": "T3/defective/2",
+          "evidence": {
+            "path": "/startup",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": false,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [
+              {
+                "message": "Error: Fixture initialization exception",
+                "script": "/startup.js",
+                "stack": [
+                  {
+                    "script": "/startup.js",
+                    "line": 1,
+                    "column": 7
+                  }
+                ]
+              }
+            ],
+            "consoleEvents": [],
+            "links": [],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D3",
+          "category": "exception",
+          "testId": "T3",
+          "sourceChecksum": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "sourceChecksumAfter": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "variant": "defective",
+          "attempt": 3,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:15.711Z",
+          "expectedAssertion": "The main region is available, the identified exception is absent during the observation window, and initialization is healthy.",
+          "outcome": "intended-assertion-failure",
+          "failureReason": "Observed exception: Error: Fixture initialization exception",
+          "intendedFailureMatch": true,
+          "durationMs": 497,
+          "evidenceReference": "T3/defective/3",
+          "evidence": {
+            "path": "/startup",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": false,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [
+              {
+                "message": "Error: Fixture initialization exception",
+                "script": "/startup.js",
+                "stack": [
+                  {
+                    "script": "/startup.js",
+                    "line": 1,
+                    "column": 7
+                  }
+                ]
+              }
+            ],
+            "consoleEvents": [],
+            "links": [],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D3",
+          "category": "exception",
+          "testId": "T3",
+          "sourceChecksum": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "sourceChecksumAfter": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "variant": "corrected",
+          "attempt": 1,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:16.208Z",
+          "expectedAssertion": "The main region is available, the identified exception is absent during the observation window, and initialization is healthy.",
+          "outcome": "pass",
+          "failureReason": null,
+          "intendedFailureMatch": false,
+          "durationMs": 471,
+          "evidenceReference": "T3/corrected/1",
+          "evidence": {
+            "path": "/startup",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D3",
+          "category": "exception",
+          "testId": "T3",
+          "sourceChecksum": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "sourceChecksumAfter": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "variant": "corrected",
+          "attempt": 2,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:16.679Z",
+          "expectedAssertion": "The main region is available, the identified exception is absent during the observation window, and initialization is healthy.",
+          "outcome": "pass",
+          "failureReason": null,
+          "intendedFailureMatch": false,
+          "durationMs": 501,
+          "evidenceReference": "T3/corrected/2",
+          "evidence": {
+            "path": "/startup",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        },
+        {
+          "defectId": "D3",
+          "category": "exception",
+          "testId": "T3",
+          "sourceChecksum": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "sourceChecksumAfter": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+          "variant": "corrected",
+          "attempt": 3,
+          "browserVersion": "Chrome/158.0.8127.108",
+          "timestamp": "2026-12-13T09:15:17.180Z",
+          "expectedAssertion": "The main region is available, the identified exception is absent during the observation window, and initialization is healthy.",
+          "outcome": "pass",
+          "failureReason": null,
+          "intendedFailureMatch": false,
+          "durationMs": 459,
+          "evidenceReference": "T3/corrected/3",
+          "evidence": {
+            "path": "/startup",
+            "status": 200,
+            "state": "available",
+            "hasMain": true,
+            "initialized": true,
+            "exceptionWindowMs": 250,
+            "imageWindowMs": 800,
+            "exceptions": [],
+            "consoleEvents": [],
+            "links": [],
+            "images": []
+          },
+          "finalClassification": "regression-verified"
+        }
+      ],
+      "finalClassification": "regression-verified"
+    }
+  ],
+  "negativeChecks": [
+    {
+      "defectId": "D1",
+      "category": "link",
+      "testId": "T1",
+      "sourceChecksum": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+      "sourceChecksumAfter": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+      "variant": "corrected-unavailable",
+      "attempt": 1,
+      "browserVersion": "Chrome/158.0.8127.108",
+      "timestamp": "2026-12-13T09:15:09.906Z",
+      "expectedAssertion": "The observed source anchor is available and its current same-origin destination returns 2xx.",
+      "outcome": "infrastructure-failure",
+      "failureReason": "net::ERR_CONNECTION_REFUSED",
+      "intendedFailureMatch": false,
+      "durationMs": 140,
+      "evidenceReference": "T1/corrected-unavailable/1",
+      "evidence": {
+        "path": "/links",
+        "state": "infrastructure",
+        "reason": "net::ERR_CONNECTION_REFUSED"
+      },
+      "finalClassification": "verification-incomplete"
+    },
+    {
+      "defectId": "D1",
+      "category": "link",
+      "testId": "T1",
+      "sourceChecksum": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+      "sourceChecksumAfter": "886a846c75084556121bb39579d25e86a27241af003a98beae638c69810e042f",
+      "variant": "unexpected-assertion",
+      "attempt": 1,
+      "browserVersion": "Chrome/158.0.8127.108",
+      "timestamp": "2026-12-13T09:15:10.046Z",
+      "expectedAssertion": "The observed source anchor is available and its current same-origin destination returns 2xx.",
+      "outcome": "unexpected-assertion-failure",
+      "failureReason": "Observed element is missing or out of scope",
+      "intendedFailureMatch": false,
+      "durationMs": 437,
+      "evidenceReference": "T1/unexpected-assertion/1",
+      "evidence": {
+        "path": "/links",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": true,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [],
+        "consoleEvents": [],
+        "links": [],
+        "images": []
+      },
+      "finalClassification": "invalid-regression-test"
+    },
+    {
+      "defectId": "D2",
+      "category": "image",
+      "testId": "T2",
+      "sourceChecksum": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+      "sourceChecksumAfter": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+      "variant": "corrected-unavailable",
+      "attempt": 1,
+      "browserVersion": "Chrome/158.0.8127.108",
+      "timestamp": "2026-12-13T09:15:13.216Z",
+      "expectedAssertion": "The observed image element loads and decodes a successful resource with positive intrinsic width.",
+      "outcome": "infrastructure-failure",
+      "failureReason": "net::ERR_CONNECTION_REFUSED",
+      "intendedFailureMatch": false,
+      "durationMs": 225,
+      "evidenceReference": "T2/corrected-unavailable/1",
+      "evidence": {
+        "path": "/images",
+        "state": "infrastructure",
+        "reason": "net::ERR_CONNECTION_REFUSED"
+      },
+      "finalClassification": "verification-incomplete"
+    },
+    {
+      "defectId": "D2",
+      "category": "image",
+      "testId": "T2",
+      "sourceChecksum": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+      "sourceChecksumAfter": "6a9a05d3a181a8d56fae76eabdcdde5d51ebb651bfdcd5f99a7721ebfa5024a0",
+      "variant": "pending-resource",
+      "attempt": 1,
+      "browserVersion": "Chrome/158.0.8127.108",
+      "timestamp": "2026-12-13T09:15:13.441Z",
+      "expectedAssertion": "The observed image element loads and decodes a successful resource with positive intrinsic width.",
+      "outcome": "inconclusive",
+      "failureReason": "Resource state did not settle within the observation bounds",
+      "intendedFailureMatch": false,
+      "durationMs": 1237,
+      "evidenceReference": "T2/pending-resource/1",
+      "evidence": {
+        "path": "/images",
+        "status": 200,
+        "state": "available",
+        "hasMain": true,
+        "initialized": true,
+        "exceptionWindowMs": 250,
+        "imageWindowMs": 800,
+        "exceptions": [],
+        "consoleEvents": [],
+        "links": [],
+        "images": [
+          {
+            "index": 0,
+            "id": "product",
+            "alt": "Product",
+            "resource": "/product.svg",
+            "complete": false,
+            "width": 0,
+            "decoded": "timeout",
+            "status": null,
+            "networkFailure": null,
+            "responseMs": null,
+            "state": "inconclusive"
+          }
+        ]
+      },
+      "finalClassification": "inconclusive"
+    },
+    {
+      "defectId": "D3",
+      "category": "exception",
+      "testId": "T3",
+      "sourceChecksum": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+      "sourceChecksumAfter": "ffb730b9faf56a55475f31188e03c1c3124fe6eed4a7ec11d5d170dc27755ac7",
+      "variant": "corrected-unavailable",
+      "attempt": 1,
+      "browserVersion": "Chrome/158.0.8127.108",
+      "timestamp": "2026-12-13T09:15:17.639Z",
+      "expectedAssertion": "The main region is available, the identified exception is absent during the observation window, and initialization is healthy.",
+      "outcome": "infrastructure-failure",
+      "failureReason": "net::ERR_CONNECTION_REFUSED",
+      "intendedFailureMatch": false,
+      "durationMs": 231,
+      "evidenceReference": "T3/corrected-unavailable/1",
+      "evidence": {
+        "path": "/startup",
+        "state": "infrastructure",
+        "reason": "net::ERR_CONNECTION_REFUSED"
+      },
+      "finalClassification": "verification-incomplete"
+    }
+  ],
+  "acceptance": {
+    "expectedCategories": true,
+    "allPairsVerified": true,
+    "allClean": true,
+    "negativesDistinguished": true
+  },
+  "durationMs": 15342
+}

@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 01 · Understand, activated with operator approval on 5 December 2026 |
-| Latest task | BB-01-004 · Competitor and Market Research Documentation |
+| Latest task | BB-01-005A · Controlled Regression Verification Feasibility Spike |
 | Current stage branch | `stage/01-understand` |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first defect-to-regression direction and supporting benchmark provisionally approved for investigation |
@@ -11,6 +11,7 @@
 | Primary target audience | Undecided |
 | Independent user interviews | Deferred |
 | MVP scope, market demand and competitive originality | Open |
+| Feasibility spike | All three controlled defect categories supported by paired runs. BB-01-005 synthesis and coordination acceptance pending. |
 | Application implementation | Has not started |
 | Architecture and technology stack | Undecided |
 | Understand target | Original target of 6 December 2026 passed. Schedule recovery is at risk and Master Discovery review is pending. |
@@ -24,6 +25,8 @@ Stage 00 established repository governance, documentation, and evidence tracking
 BB-01-003 recorded seven problem hypotheses, five candidate personas, and the source checks supporting continued investigation. See the [problem validation](docs/research/PROBLEM_VALIDATION.md), [user research](docs/research/USER_RESEARCH.md), and [task evidence](evidence/01-understand/task-01-003.md).
 
 BB-01-004 documented substantial competitor overlap and narrowed the proposed product direction. Defect-specific evidence remains an unvalidated opportunity. See the [competitor analysis](docs/research/COMPETITOR_ANALYSIS.md) and [task evidence](evidence/01-understand/task-01-004.md).
+
+BB-01-005A detected and independently reproduced three fixture defects, generated tests from the findings, and recorded nine intended failures and nine corrected passes. The evidence supports controlled fixture feasibility. Production behavior remains unevaluated. See the [spike evidence](evidence/01-understand/task-01-005A.md).
 
 ## Schedule escalation
 
