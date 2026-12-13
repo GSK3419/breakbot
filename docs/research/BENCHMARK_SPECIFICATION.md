@@ -22,7 +22,7 @@ Each row describes a future case. The corrected variant preserves a meaningful t
 | ID | Partition | Candidate defective behavior | Expected corrected behavior |
 | --- | --- | --- | --- |
 | L01 | Development | An internal anchor resolves to HTTP 404. | The intended route returns a successful document. |
-| L02 | Development | A relative href resolves to the wrong or missing route. A reachable wrong route requires an explicit expected destination within the approved detector scope. | The relative link resolves to the declared destination. |
+| L02 | Development | An incorrect relative internal href resolves to a missing destination returning HTTP 404. A reachable HTTP 200 destination with the wrong content is outside DEF01 and L02 eligibility. | The corrected relative link resolves to the declared available destination and valid navigation succeeds. |
 | L03 | Development | An internal link on a nested page points to a missing destination. | The anchor remains discoverable on the nested page and navigation succeeds. |
 | L04 | Development | An internal redirect chain terminates at a missing page. | The chain terminates at a valid in-scope destination. |
 | L05 | Reserved holdout A | Link case reserved. | Prepared with the holdout fixture. |

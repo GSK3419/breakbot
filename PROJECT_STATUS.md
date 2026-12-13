@@ -3,18 +3,22 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 01 · Understand, activated with operator approval on 5 December 2026 |
-| Latest task | BB-01-007 · Product Requirements and MVP Definition |
+| Latest task | BB-01-008 · Viability Assessment and Decision Gate |
 | Current stage branch | `stage/01-understand` |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
 | Problem discovery | Working problem definition approved. Secondary research provisionally approved for further investigation. |
 | Primary target audience | AI-assisted solo web developers |
 | Independent user interviews | Deferred |
-| MVP scope | Broken internal links, broken conventional images, and uncaught page-initialization exceptions. Lightweight web interface desired, with a complete runnable CLI fallback. |
+| MVP scope | Broken internal links, broken conventional images, and uncaught page-initialization exceptions. |
+| Minimum delivery planning baseline | Complete local CLI and 18-case BugLab. The lightweight web interface and 30-case benchmark are conditional enhancements. |
 | Market demand and competitive originality | Unvalidated |
 | Feasibility | All three controlled defect categories supported by paired runs. BB-01-005A and BB-01-005B accepted with warnings. |
 | Evaluation methodology | BB-01-006 accepted with warnings. Provisional 30-case target and approved 18-case fallback. |
-| Product requirements | BB-01-007 ready for coordination acceptance. Definition of Done and numerical release thresholds remain provisional. |
+| Product requirements | BB-01-007 accepted with warnings. Definition of Done and numerical release thresholds remain provisional. |
+| Viability decision | Conditional GO for preparation. BB-01-008 ready for coordination acceptance. |
+| Engineering budget | 70 gross hours, 14 protected contingency hours, and 56 planned hours. Minimum expected effort is 55 hours. |
+| Financial target | Zero additional paid infrastructure expenditure. |
 | Experimental technology candidates | Direct CDP and Playwright retained for comparison during Plan |
 | Application implementation | Has not started |
 | Architecture and technology stack | Undecided |
@@ -38,9 +42,11 @@ BB-01-006 specified the evaluation protocol, integrity gates, benchmark inventor
 
 BB-01-007 recorded the approved product identity, audience, delivery fallback, and requirements. Stage 01 remains active. See the [project brief](docs/PROJECT_BRIEF.md), [requirements](docs/REQUIREMENTS.md), and [task evidence](evidence/01-understand/task-01-007.md).
 
+BB-01-008 recorded the Conditional GO, active delivery baseline, capacity and cost constraints, and revised schedule proposal. L02 now requires a missing relative destination returning HTTP 404. See the [viability assessment](docs/research/VIABILITY_ASSESSMENT.md), [benchmark specification](docs/research/BENCHMARK_SPECIFICATION.md), and [task evidence](evidence/01-understand/task-01-008.md).
+
 ## Schedule escalation
 
-The coordination chat proposed the following compressed dates in December 2026. The operator approved referring the proposal to Master Discovery. Review remains pending and the existing roadmap remains in effect.
+The coordination chat's earlier compressed proposal is preserved below. BB-01-008 records the [revised 56-hour proposal](docs/research/VIABILITY_ASSESSMENT.md#proposed-remaining-schedule) for Master Discovery review. Approval remains pending and the existing roadmap remains in effect.
 
 | Stage or milestone | Proposed dates |
 | --- | --- |
