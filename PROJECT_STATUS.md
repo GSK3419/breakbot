@@ -3,16 +3,18 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 01 · Understand, activated with operator approval on 5 December 2026 |
-| Latest task | BB-01-006 · Evaluation Methodology and Benchmark Specification |
+| Latest task | BB-01-007 · Product Requirements and MVP Definition |
 | Current stage branch | `stage/01-understand` |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
-| BreakBot and BugLab | Evidence-first defect-to-regression direction and supporting benchmark provisionally approved for investigation |
+| BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
 | Problem discovery | Working problem definition approved. Secondary research provisionally approved for further investigation. |
-| Primary target audience | Undecided |
+| Primary target audience | AI-assisted solo web developers |
 | Independent user interviews | Deferred |
-| MVP scope, market demand and competitive originality | Open |
+| MVP scope | Broken internal links, broken conventional images, and uncaught page-initialization exceptions. Lightweight web interface desired, with a complete runnable CLI fallback. |
+| Market demand and competitive originality | Unvalidated |
 | Feasibility | All three controlled defect categories supported by paired runs. BB-01-005A and BB-01-005B accepted with warnings. |
-| Evaluation methodology | BB-01-006 ready for coordination acceptance. Documented provisional 30-case target and approved 18-case fallback. |
+| Evaluation methodology | BB-01-006 accepted with warnings. Provisional 30-case target and approved 18-case fallback. |
+| Product requirements | BB-01-007 ready for coordination acceptance. Definition of Done and numerical release thresholds remain provisional. |
 | Experimental technology candidates | Direct CDP and Playwright retained for comparison during Plan |
 | Application implementation | Has not started |
 | Architecture and technology stack | Undecided |
@@ -33,6 +35,8 @@ BB-01-005A detected and independently reproduced three fixture defects, generate
 BB-01-005B reconciled the spike records and documented the approved engineering principles, provisional candidates, and open risks. Stage 01 remains active. See the [technical feasibility synthesis](docs/research/FEASIBILITY.md), [risk register](docs/research/RISK_REGISTER.md), and [task evidence](evidence/01-understand/task-01-005B.md).
 
 BB-01-006 specified the evaluation protocol, integrity gates, benchmark inventory, and comparative plan. Benchmark implementation and measurements are future work. See the [evaluation methodology](docs/research/EVALUATION_METHODOLOGY.md), [benchmark specification](docs/research/BENCHMARK_SPECIFICATION.md), and [task evidence](evidence/01-understand/task-01-006.md).
+
+BB-01-007 recorded the approved product identity, audience, delivery fallback, and requirements. Stage 01 remains active. See the [project brief](docs/PROJECT_BRIEF.md), [requirements](docs/REQUIREMENTS.md), and [task evidence](evidence/01-understand/task-01-007.md).
 
 ## Schedule escalation
 

@@ -6,48 +6,63 @@ BreakBot is a solo developer's proposal for the Build with Codex One-Month Chall
 
 Developers need a practical way to discover and reproduce common website defects without disproportionate manual exploratory testing, evidence collection and regression test authoring effort.
 
-Solo developers, small development teams and AI-assisted developers are candidate users, but the primary target audience remains undecided.
-
 Existing testing tools provide valuable automation capabilities, but developers may still need to configure checks, interpret findings, assemble reproduction evidence and create tests for newly discovered defects.
 
-## Provisional product direction
+## Vision, mission, and positioning
 
-BreakBot is a proposed evidence-first website QA engine. It would explore authorized websites within a defined scope, discover objectively detectable defects, capture reproducible technical evidence, and generate executable regression tests where feasible.
+**Vision.** Enable developers to discover website defects and turn those discoveries into trustworthy, executable regression tests without disproportionate manual QA effort.
 
-The proposal focuses on demonstrating that supported regression tests detect the intended defect and pass after correction. Broader human QA remains necessary. The [competitor analysis](research/COMPETITOR_ANALYSIS.md) explains the documented overlap and the open question of whether clearer evidence would add value.
+**Mission.** Connect discovery, independent reproduction, technical evidence, regression generation, and verification in an evidence-first website QA workflow.
 
-## Proposed outcomes
+**Positioning.** BreakBot is an evidence-first website QA tool for AI-assisted developers. The planned workflow discovers supported defects on authorized local websites, independently reproduces them where possible, generates actionable reports, and creates executable regression tests. When defective and corrected versions are available, verification requires the same test to fail for the intended reason before correction and pass afterward, with retained execution evidence supporting the claim.
 
-- Discover candidate website defects and distinguish confirmed failures from suspicions.
-- Capture the steps, conditions, and observations needed to reproduce confirmed failures.
-- Generate actionable bug reports and regression tests whose behavior can be verified.
-- Use BugLab as a proposed supporting benchmark with known defects, corrected variants, and clean controls. Measure detection accuracy, evidence quality, and regression-test validity under controlled conditions.
+BreakBot covers defined objective checks and works alongside human QA. Automatic repair, general website correctness judgments, and unrestricted internet scanning are outside its scope. The [competitor analysis](research/COMPETITOR_ANALYSIS.md) documents material overlap. Market demand and competitive superiority remain unvalidated.
 
-## Proposed regression verification principle
+## Approved audiences
 
-A fully verified regression test would fail against defective behavior for the intended reason, pass unchanged against corrected behavior, and have recorded execution evidence for both runs. When corrected behavior is unavailable, the record can identify a reproduced defect. Full test verification remains pending. These principles are subject to feasibility and requirements approval.
+The **primary audience** is AI-assisted solo web developers who develop and ship applications, use assistants such as Codex, and typically own development, testing, and deployment. They may have no dedicated QA support. Candidate pain points are limited exploration time, difficult reproduction, incomplete bug reports, and gaps in regression coverage. Desired outcomes are objective findings, actionable evidence for developers and coding assistants, reusable tests, and confirmation that a correction addresses the intended defect.
 
-## Feasibility research candidates
+**Secondary audiences** are conventional solo developers and small development teams. Development agencies and professional QA teams are future audiences. Enterprise organizations are outside the initial scope. The operator made this strategic choice based on secondary research and delivery constraints. Direct interviews remain deferred and independent customer validation remains outstanding. The [user research](research/USER_RESEARCH.md) preserves the earlier candidate profiles and uncertainty.
 
-| Priority | Candidate checks |
+## Jobs to be done
+
+| ID | Job |
 | --- | --- |
-| Core | Broken internal links, uncaught JavaScript exceptions, and broken image or resource loads. |
-| Optional | Horizontal viewport overflow and automated accessibility violations. |
-| Deferred | Complex form behavior, subjective visual design, business logic, authentication, and payment flows. |
+| JT01 | Discover objective website defects before shipping. |
+| JT02 | Obtain enough evidence to understand and reproduce a defect. |
+| JT03 | Provide actionable defect information to a coding assistant. |
+| JT04 | Generate reusable tests that protect against recurrence. |
+| JT05 | Verify that a correction resolves the intended defect. |
 
-Feasibility research will assess reliable detection, evidence, and verification for these candidates. MVP requirements await approval. Security vulnerability scanning is outside the proposed initial scope.
+## User journeys
 
-## Controlled feasibility
+### A · Discover and report
 
-The evidence-first defect-to-regression workflow is technically feasible in the evaluated local environment. The spike demonstrated detection, independent reproduction, template-based test generation, intended-failure validation, and paired regression verification for broken internal links, broken images, and page-initialization JavaScript exceptions. These are provisional MVP candidates. Responsive layout and accessibility checks are deferred from the initial core scope.
+1. Start an authorized local website.
+2. Supply its URL and permitted scope.
+3. Run bounded exploration and supported defect detection.
+4. Let BreakBot attempt independent reproduction and generate evidence-backed reports.
+5. Review or export the findings.
 
-The results support continuing toward evaluation methodology. Production readiness, general website coverage, statistical reliability, secure public deployment, and competitive superiority remain unvalidated. Final MVP, audience, architecture, and technology stack remain open. See the [technical feasibility synthesis](research/FEASIBILITY.md) and [risk register](research/RISK_REGISTER.md).
+### B · Correct with an external coding assistant
 
-## Questions to resolve
+1. Select a confirmed defect and obtain its reproduction instructions and evidence.
+2. Give the exported report to Codex or another coding assistant as needed.
+3. The developer or assistant corrects the application outside BreakBot.
+4. Start the corrected website version.
 
-- Which user workflows and defect classes are appropriate for the first evaluation?
-- What evidence is sufficient to reproduce a defect and verify a regression test?
-- How should the benchmark represent known defects and clean behavior?
-- What scope and success criteria are feasible for the submission timeline?
+An actionable export satisfies the initial handoff. The product remains independent of any particular assistant and requires no direct Codex API integration.
 
-BreakBot and BugLab remain proposed concepts. The primary audience, MVP scope, success criteria, architecture, and technology stack remain undecided. Technical design belongs in Plan and requires user approval for major architecture decisions. See the [problem validation](research/PROBLEM_VALIDATION.md) and [user research](research/USER_RESEARCH.md).
+### C · Verify and prevent recurrence
+
+1. Generate an executable regression test from the observed and reproduced defect.
+2. Execute it on the defective version and validate the intended failure.
+3. Execute the identical test on the corrected version.
+4. Review both outcomes and the supporting evidence. If corrected behavior is unavailable, verification remains incomplete.
+5. Export the executable test and verification record.
+
+## MVP and feasibility
+
+The approved MVP covers broken internal links, broken conventional images, and uncaught page-initialization JavaScript exceptions, as defined in the [requirements](REQUIREMENTS.md). The controlled spike demonstrated the defect-to-regression sequence for these three fixture categories. Production readiness, general website coverage, statistical reliability, and secure public deployment remain unvalidated. BugLab is the primary controlled benchmark for evaluation. [Feasibility](research/FEASIBILITY.md) · [Benchmark specification](research/BENCHMARK_SPECIFICATION.md)
+
+The desired format is a lightweight web interface with a complete runnable CLI fallback. The workflow is independent of the graphical interface. Architecture and technology selection are deferred to Plan. Numerical release thresholds and the Definition of Done remain provisional. [Requirements](REQUIREMENTS.md) · [Risk register](research/RISK_REGISTER.md)
