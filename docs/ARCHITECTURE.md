@@ -6,7 +6,7 @@
 
 | Alternative | Advantages | Costs and disposition |
 | --- | --- | --- |
-| Modular local CLI, one controller with bounded execution processes | One install and local data ownership. Pure core logic can be tested independently. Browser and test lifetimes can be supervised. | IPC, cleanup, and independent egress controls add work. **Proposed.** |
+| Modular local CLI, one controller with bounded execution processes | One install and local data ownership. Pure core logic can be tested independently. Browser and test lifetimes can be supervised. | IPC, cleanup, and independent egress controls add work. Proposed in BB-02-002 and approved in BB-02-003. Detailed enforcement remains gated. |
 | Entire workflow in the controller process plus browser | Least application plumbing and easiest initial debugging. | Test hangs or failures share the controller lifecycle. Broadens access to local artifacts and environment. Keep pure orchestration, normalization, and rendering in the controller. |
 | Local or distributed API, workers, queue, and database | Independent deployment, persistent job recovery, and higher parallel throughput. | Adds service management, secrets, serialization, and release work. Current local workflow and concurrency do not justify it. Reconsider only after a separately approved need. |
 
@@ -82,7 +82,7 @@ Each inclusive range gives all its requirements the listed proposed disposition.
 | FR03–FR05 | Must | A02 | Explorer owns reachability and normalization. Controller and supervisor enforce exploration limits. |
 | FR06 | Must | A01 | Policy and independent execution boundary govern navigation, redirects, and subresources. |
 | FR07 | Must | A02 | Explorer sends visited, skipped, and failed dispositions to evidence. |
-| FR08 | Should | A02 | CLI exposes supported limits through policy validation and execution records. |
+| FR08 | Should | A02 | If allocated, CLI supports overrides of approved limits through policy validation and execution records. Core enforcement of effective bounds remains mandatory. |
 | FR09–FR11 | Must | A03 | Three detector modules consume browser and network observations for DEF01–DEF03. |
 | FR12 | Must | A03, A04 | Findings correlate supported observations and reproduction. Evaluator scores controls and corrections separately. |
 | FR13 | Must | A03 | Findings owns occurrence identity and deduplication. |
@@ -106,7 +106,7 @@ Each inclusive range gives all its requirements the listed proposed disposition.
 | FR42 | Must | A07 | Export preserves verification outcomes, evidence links, and source hashes. |
 | FR43 | Must | A08, A10 | CLI and release setup provide a usable scan entry point. |
 | FR44–FR45 | Must | A08 | CLI and reports surface summaries, dispositions, and artifact access. |
-| FR46–FR47 | Should | A08 | Progress comes from workflow events. A conditional UI uses that workflow and safe exports. |
+| FR46–FR47 | Should | A08 | If allocated, CLI progress comes from workflow events on the diagnostic stream. The conditional UI uses that workflow and safe exports. Both remain outside current allocation. |
 | FR48 | Must | A09 | BugLab fixture host and evaluator deliver the controlled benchmark. |
 | FR49 | Must | A09, A10 | Evaluator and release instructions preserve frozen configuration and repeatability. |
 | FR50 | Must | A09 | Evaluator retains raw counts, scores, failed cases, deviations, and limitations. |

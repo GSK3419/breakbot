@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
-| Latest task | BB-02-008A · Plan Readiness Audit and Decision Reconciliation |
+| Latest task | BB-02-008B · Focused Design Corrections and Decision Reconciliation |
 | Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -53,7 +53,7 @@ The operator granted that authorization in BB-02-001. The local `stage/02-plan` 
 
 The operator accepted BB-02-001 with warnings and confirmed its actual model and reasoning effort. BB-02-002 mapped all 76 approved requirements to proposed responsibilities and recorded architecture and stack alternatives for approval. The approved requirements and inherited finding gates continue to apply. [Architecture proposal](docs/ARCHITECTURE.md) · [Technology stack proposal](docs/TECH_STACK.md) · [Task evidence](evidence/02-plan/task-02-002.md)
 
-The operator accepted BB-02-002 with warnings. BB-02-003 records approval dispositions, reconciles BB-02-002 model metadata, and proposes UR-03 execution semantics and UR-05 readiness and boundary contracts. UR-03 awaits operator review. UR-05 remains open and blocks Build readiness until independent Windows enforcement and process controls have sufficient evidence. A separate controlled feasibility experiment awaits authorization. [Decisions](docs/DECISION_LOG.md#bb-02-003-operator-dispositions) · [Security design](docs/SECURITY_DESIGN.md) · [Execution semantics](docs/REGRESSION_SEMANTICS.md) · [Task evidence](evidence/02-plan/task-02-003.md)
+The operator accepted BB-02-002 with warnings. BB-02-003 records approval dispositions, metadata reconciliation, and proposed UR-03 and UR-05 design. Its historical feasibility proposal used Windows. The later recovery and coordination entries below govern the current environment decision. [Decisions](docs/DECISION_LOG.md#bb-02-003-operator-dispositions) · [Task evidence](evidence/02-plan/task-02-003.md)
 
 The operator accepted BB-02-003 with warnings and authorized a read-only readiness assessment. BB-02-003A found no verified disposable Windows guest ready for BB-02-003B. The experiment is blocked pending a suitable lab, tool and privilege confirmation, and separate execution authorization. UR-03 remains Proposed and UR-05 remains open. [Readiness assessment](evidence/02-plan/task-02-003A.md)
 
@@ -75,7 +75,7 @@ The operator accepted BB-02-006 with warnings. BB-02-007 proposes conditional de
 
 ## Schedule escalation
 
-The operator accepted BB-02-007 with warnings. BB-02-008A reconciled the local Plan records and prepared the operator decision package. Stage 02 remains active and closure is blocked. Stage 03 remains NO-GO. UR-01 and UR-02 remain open, UR-03 remains Proposed, UR-04 remains open pending operator approval, and UR-05 remains open and blocks Stage 03. BB-02-003B remains unauthorized. Master Discovery coordination remains pending. No prepared native Linux lab is verified, a disposable remote lab requires explicit operator approval, and the conditional Windows release direction is unchanged. Overall delivery remains Conditional GO, eligibility is unverified, and optional implementation stays frozen. Protect 14 hours of contingency and 27 December for submission. BB-02-008B awaits operator review and authorization. [Audit and decision package](docs/PLAN_READINESS_AUDIT.md) · [Task evidence](evidence/02-plan/task-02-008A.md)
+The operator accepted BB-02-007 with warnings. BB-02-008A reconciled the local Plan records and prepared the readiness audit. BB-02-008B refined the proposed regression semantics, contracts, CLI terminal outcomes and evaluation protocol and corrected the planning references. The approved architecture fundamentals and conditional browser and topology choices stand. No new design approval was supplied. Stage 02 remains active and closure is blocked. Stage 03 remains NO-GO. UR-01 and UR-02 remain open, UR-03 remains Proposed, UR-04 remains open pending operator approval, and UR-05 remains open and blocks Stage 03. BB-02-003B remains unauthorized. Master Discovery coordination remains pending. Prepared native Linux is unverified and remote lab access requires explicit approval. The conditional Windows release direction stands. Eligibility is unverified, delivery remains Conditional GO, and optional implementation stays frozen. Protect 14 hours of contingency and 27 December for submission. [Operator package](docs/PLAN_READINESS_AUDIT.md#bb-02-008b-operator-approval-package) · [Task evidence](evidence/02-plan/task-02-008B.md)
 
 The coordination chat's earlier compressed proposal is preserved below. BB-01-008 records the [historical 56-hour proposal](docs/research/VIABILITY_ASSESSMENT.md#proposed-remaining-schedule). The later [Master Discovery disposition](docs/research/VIABILITY_ASSESSMENT.md#bb-01-010b-master-discovery-disposition) accepts revised availability for planning. The roadmap remains in effect.
 

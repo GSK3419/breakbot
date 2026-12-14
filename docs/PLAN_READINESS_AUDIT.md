@@ -216,3 +216,68 @@ The root AGENTS.md covers stage authorization and branch provenance, scope, scop
 | Stage 03 activation readiness | BLOCKED | UR-05 is explicit, UR-03 remains Proposed, and Plan closure and separate Build authorization are pending. |
 
 Recommend **BB-02-008B, reconcile explicit operator approvals and authorized focused corrections**, after the operator answers Groups A and C. Master Discovery can coordinate existing prepared lab access and authoritative rules in parallel. If there is no viable lab path by the reforecast gate, escalate schedule and viability through the existing handoff. Separate authorization is required for feasibility, provisioning, release strategy changes, any Plan PR, closure and Stage 03. [Project status](../PROJECT_STATUS.md) · [Decision log](DECISION_LOG.md#bb-02-008a-readiness-audit)
+
+## BB-02-008B correction dispositions
+
+**14 December 2026.** The preceding audit is the BB-02-008A snapshot. The focused changes below are ready for review. The operator authorized the documentation task. Design approvals, empirical evidence, funding, Plan closure and Stage 03 authorization still require their own decisions.
+
+| Finding | Current disposition |
+| --- | --- |
+| F01 · Critical | Open. Master Discovery still needs to verify existing prepared Linux access first. Remote access requires explicit approval. UR-05 still blocks Plan closure and Stage 03. [Escalation](handoffs/02-plan-security-blocker-escalation.md) |
+| F02 · High | Deterministic correction Proposed. A fully valid defective pass and corrected conclusive assertion failure is Not verified. Higher-priority conditions retain their own dispositions. UR-03 still awaits approval. [Pair rules](REGRESSION_SEMANTICS.md#repeats-and-pair-dispositions) |
+| F03 · Medium | Correction Proposed. Evaluator-owned keys, stable product slots, mandatory evidence and publication rules are documented. Schema freeze awaits contract approval. [Contracts](DATA_CONTRACTS_AND_CLI.md) · [Matching](EVALUATION_SPECIFICATION.md#evaluator-occurrence-and-binary-slot-identity) |
+| F04 · Medium | Correction Proposed. Six process codes, stream and artifact treatment for each command, and an explicit approval and freeze gate are documented. [Exit codes](DATA_CONTRACTS_AND_CLI.md#proposed-process-exit-codes) |
+| F05 · High | Open. Availability, official rules and compatible release proof/effort are outstanding. Preserve the 15 December lab checkpoint, 18 December working slice target, 19 December latest responsible cutoff under scenario A, 14-hour reserve and 27 December submission day. [Forecast](IMPLEMENTATION_PLAN.md#critical-path-and-dated-checkpoints) |
+| F06 · Low | Documentary correction applied. Current status and milestones reflect the approval/closure sequence, FR08 is conditional and FR46's CLI check is CLI01. Historical evidence and requirement priorities remain intact. [Traceability](REQUIREMENTS_TRACEABILITY.md) |
+| F07 · Low | Open. Confirm actual metadata where reliable. BB-02-008B adds one Unknown pair. [Reconciliation table](../evidence/02-plan/task-02-008B.md#metadata-reconciliation) |
+
+## BB-02-008B operator approval package
+
+The 25 IDs below retain their logged disposition. Quoted statements are proposed operator replies. Review them individually. Capacity, lab, release and empirical gates remain independently enforceable. [Decision log](DECISION_LOG.md) · [Task evidence](../evidence/02-plan/task-02-008B.md)
+
+### A · Ready for approval after focused correction
+
+| Decision ID and current status | Proposed approval statement | Recommendation, dependency and blocking impact |
+| --- | --- | --- |
+| BB-02-003/2 · Proposed, UR-03 Proposed | “Approve layered attempt, repeat and pair semantics, the proposed two-second post-readiness window and positive corrected health, N01–N08, and Not verified for a valid defective pass with conclusive corrected failure.” | Approve the design before dependent implementation. Authorized profile preflight and actual acceptance still required. [Semantics](REGRESSION_SEMANTICS.md) |
+| BB-02-004/2 · Proposed | “Approve nine record types, shared validated reports, evaluator-owned occurrence keys, versioned slot joins, partial publication rules and the six CLI operations with codes 0, 2, 3, 4, 5 and 6.” | Approve for contract refinement and freeze after schema/migration and syntax decisions. UR-03 governs dependent verification. [Contracts](DATA_CONTRACTS_AND_CLI.md) |
+| BB-02-005/1 · Proposed | “Approve the 18-case allocation, 12 corrected variants, evaluator-only truth and retention of first holdout results, including invalid first runs.” | Approve inventory and custody. Topology, separation and actual preflight remain gated. [Benchmark](BENCHMARK_DESIGN.md) |
+| BB-02-005/2 and BB-02-006/3 · Proposed, UR-04 Open | “Approve the proposed applicability, report coverage, occurrence deduplication, healthy-slot attribution, denominator membership and disclosure rules with unchanged formulas and rubric weights.” | Approve scoring before evaluation freeze with UR-03 and stable joins. Actual scores remain unassessed. [Evaluation](EVALUATION_SPECIFICATION.md) |
+| BB-02-005/3 · Proposed | “Approve three scheduled attempts per side, first-result retention, no replacement retries, integrity review and the matched Codex comparison protocol.” | Approve design contingent on authorized scope, readiness, versioned slots and approved scoring before actual freeze and execution. [Repeats](EVALUATION_SPECIFICATION.md#repeat-protocol) |
+| BB-02-006/1 and BB-02-006/2 · Proposed | “Approve the risk-based test and traceability plan and L01/L01-C as the first slice once entry and boundary gates are met.” | Approve planning now. UR-03, UR-05, frozen contracts and Stage 03 authorization govern implementation. [Test strategy](TEST_STRATEGY.md) |
+| BB-02-007/3 · Proposed | “Approve the six Build milestones and lifecycle ordering as the conditional plan with optional work frozen and separate stage authorization.” | Approve sequencing. Reconfirm capacity and profile before using the dates. [Milestones](IMPLEMENTATION_PLAN.md#build-milestones-and-requirement-delivery-paths) |
+| BB-02-008A/1 · Proposed | “Accept the focused documentary corrections for operator review and retain each underlying unresolved gate.” | Acknowledge reconciliation separately from the individual approvals and future task authorization. |
+
+### B · Conditional approval requiring implementation or validation
+
+| Decision ID and current status | Proposed approval statement | Recommendation, dependency and blocking impact |
+| --- | --- | --- |
+| BB-02-002/1, BB-02-002/2, BB-02-002/4 and BB-02-002/5 · Approved | “Retain the approved supervised modular CLI, strict TypeScript on supported Node LTS with native parsing and node:test, trusted templates, and versioned filesystem exports.” | Preserve existing approvals. Detailed interface, runtime, dependency and enforcement acceptance follow. |
+| BB-02-002/3 · Conditionally approved | “Retain Playwright and managed Chromium subject to independent scope, isolation, cancellation and resource proof.” | Existing conditions remain until UR-05 and supported profile validation. |
+| BB-02-002/6 · Conditionally approved | “Retain loopback BugLab and evaluator-only truth subject to the proven topology and access isolation.” | Validate prerequisites and G05 before qualification. |
+| BB-02-002/7 · Conditionally approved | “Retain a versioned runnable CLI, conditional Windows installation validation and stage-authorized CI, subject to eligibility and release proof.” | Release eligibility and supported-profile validation block Ship. |
+| BB-02-007/2 · Proposed | “Retain a single release profile and the current conditional Windows direction pending rules, independent release-profile evidence and sizing of any port.” | Review the conditional strategy only. Any platform change and Ship require further approval. [Release strategy](RELEASE_STRATEGY.md) |
+
+### C · Requires empirical evidence
+
+| Decision ID and current status | Proposed approval statement | Recommendation, dependency and blocking impact |
+| --- | --- | --- |
+| BB-02-003C/1 · Proposed | “Confirm prepared native Linux as the first feasibility candidate once access, tools, privileges, isolation and restoration are demonstrated.” | Investigate existing access. Scope and execution need separate authorization. No release platform approval follows. |
+| BB-02-004/1 · Pending coordination, UR-05 Open | “Review the authorized lab's allowed and denied receipts, independent process containment and limit observations, isolated evaluator data, restoration and ordinary-local applicability before accepting the boundary.” | Keep Plan closure and Stage 03 blocked until sufficient evidence and operator disposition. Remote lab access and any experiment need explicit authorization. [Empirical evidence requirements](#ur-05--open-and-blocks-stage-03) |
+
+### D · Requires external information
+
+| Decision ID and current status | Proposed approval statement | Recommendation, dependency and blocking impact |
+| --- | --- | --- |
+| BB-02-007/1 · Proposed, UR-01 Open | “Confirm actual daily availability, nonworking days and review windows before accepting the reforecast; retain 14 protected hours and 27 December for submission.” | Confirm availability and utilization assumption. Forecast and Plan closure disposition await confirmation. |
+| UR-02 under BB-02-007/2 · Open | “Confirm the runnable CLI and entrant eligibility from authoritative rules, the exact deadline and timezone, official form, rubric and final release requirements.” | Obtain written organizer instructions. Release approval and competition claims await verification. |
+| BB-02-003E/1 · Proposed | “Continue authorized bounded Plan work while Master Discovery verifies prepared access or presents an explicitly approvable remote option.” | Keep 15 December escalation checkpoint. A lab access decision cannot satisfy UR-05 by itself. |
+
+### E · Deferred
+
+| Decision ID and current status | Proposed approval statement | Recommendation, dependency and blocking impact |
+| --- | --- | --- |
+| BB-02-003/1 and BB-02-003A/1 · Historical Proposed, current Windows feasibility track deferred | “Leave the original Windows lab design deferred for this schedule and keep BB-02-003B unauthorized.” | Revisit only with verified suitable access and separately authorized scope. The feasibility gate is independent of this historical candidate. |
+| BB-02-003D/1 · Proposed deferment, assessed-laptop WSL2 NO-GO | “Retain the current-laptop WSL2 NO-GO and defer provisioning and additional candidate work.” | No independent entry gate from this candidate. Keep deferred containers and optional implementation off the schedule. |
+
+After operator review, record explicit dispositions and confirm lab access, availability and authoritative rules through existing coordination. If no viable lab path is confirmed by the checkpoint, escalate capacity and viability without shifting protected submission or contingency time.

@@ -120,3 +120,7 @@ References BB-02-002/1 through /7 identify the seven proposal rows above in orde
 | Date | Record | Status | Basis and remaining gates |
 | --- | --- | --- | --- |
 | 2026-12-14 | BB-02-008A/1 · Review the audit and reconcile explicit operator decisions in a bounded follow-up | Proposed | BB-02-007 accepted with warnings. Audit is ready for review. Stage 02 closure is blocked and Stage 03 remains NO-GO. UR-01, UR-02 and UR-04 remain open, UR-03 stays Proposed, and UR-05 stays open and blocks Stage 03. BB-02-003B remains unauthorized. Master Discovery coordination and authoritative competition evidence remain pending. Keep conditional Windows, the optional freeze, 14 protected contingency hours and 27 December for submission. [Register and operator package](PLAN_READINESS_AUDIT.md) · [Task evidence](../evidence/02-plan/task-02-008A.md) |
+
+## BB-02-008B focused reconciliation
+
+**14 December 2026.** The follow-up under BB-02-008A/1 documents proposed corrections to BB-02-003/2, BB-02-004/2, BB-02-005/1–3 and BB-02-006/1–3. Proposed outcomes, schedule and evidence contracts, evaluator joins and numeric CLI exit codes await explicit operator approval. No decision status was upgraded. UR-01, UR-02, UR-04 and UR-05 remain open, UR-03 remains Proposed, and BB-02-003B remains unauthorized. Stage 02 closure and Stage 03 activation remain blocked. [Current operator package](PLAN_READINESS_AUDIT.md#bb-02-008b-operator-approval-package) · [Task evidence](../evidence/02-plan/task-02-008B.md)
