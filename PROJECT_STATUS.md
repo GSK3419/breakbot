@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
-| Latest task | BB-02-007 · Implementation Roadmap, Capacity Reforecast and Release Strategy |
+| Latest task | BB-02-008A · Plan Readiness Audit and Decision Reconciliation |
 | Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -74,6 +74,8 @@ The operator accepted BB-02-005 with warnings. BB-02-006 maps all 76 approved re
 The operator accepted BB-02-006 with warnings. BB-02-007 proposes conditional delivery windows, approval gates, a capacity reforecast and release readiness checks. The expected workload fits the 10 h/day planning scenario only if a suitable lab, verified boundary, timely approvals and a compatible approved release profile are secured. The organizer's public page does not verify local CLI eligibility or the exact deadline. Independent Plan work can continue with authorization. Stage 03 remains NO-GO. UR-01, UR-02, UR-04 and UR-05 remain open, UR-03 remains Proposed, and BB-02-003B remains unauthorized. Optional implementation stays frozen. [Implementation plan](docs/IMPLEMENTATION_PLAN.md) · [Release strategy](docs/RELEASE_STRATEGY.md) · [Task evidence](evidence/02-plan/task-02-007.md)
 
 ## Schedule escalation
+
+The operator accepted BB-02-007 with warnings. BB-02-008A reconciled the local Plan records and prepared the operator decision package. Stage 02 remains active and closure is blocked. Stage 03 remains NO-GO. UR-01 and UR-02 remain open, UR-03 remains Proposed, UR-04 remains open pending operator approval, and UR-05 remains open and blocks Stage 03. BB-02-003B remains unauthorized. Master Discovery coordination remains pending. No prepared native Linux lab is verified, a disposable remote lab requires explicit operator approval, and the conditional Windows release direction is unchanged. Overall delivery remains Conditional GO, eligibility is unverified, and optional implementation stays frozen. Protect 14 hours of contingency and 27 December for submission. BB-02-008B awaits operator review and authorization. [Audit and decision package](docs/PLAN_READINESS_AUDIT.md) · [Task evidence](evidence/02-plan/task-02-008A.md)
 
 The coordination chat's earlier compressed proposal is preserved below. BB-01-008 records the [historical 56-hour proposal](docs/research/VIABILITY_ASSESSMENT.md#proposed-remaining-schedule). The later [Master Discovery disposition](docs/research/VIABILITY_ASSESSMENT.md#bb-01-010b-master-discovery-disposition) accepts revised availability for planning. The roadmap remains in effect.
 
