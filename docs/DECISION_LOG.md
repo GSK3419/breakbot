@@ -148,3 +148,9 @@ BB-02-002/3, /6 and /7 keep their existing conditions. UR-01, UR-02 and UR-05 st
 | Date | Record | Status | Operator basis and remaining gates |
 | --- | --- | --- | --- |
 | 2026-12-14 | BB-02-009/1 · Evaluate a restricted native Windows profile if a suitable prepared lab is confirmed | Proposed | The operator prefers compatibility with the existing Windows development environment if the approved security requirements can be satisfied responsibly. That preference approves neither a security mechanism nor a release platform. Native Linux remains a feasibility option. Retain evidence, authorization, scope and release gates. No experiment or provisioning authorized. UR-05 stays open, BB-02-003B stays unauthorized, Stage 02 closure remains blocked and Stage 03 remains NO-GO. [Architecture review](SECURITY_ARCHITECTURE_PROPORTIONALITY_REVIEW.md) · [Task evidence](../evidence/02-plan/task-02-009.md) |
+
+## BB-02-009A current laptop readiness
+
+| Date | Record | Status | Basis and next decision |
+| --- | --- | --- | --- |
+| 2026-12-14 | BB-02-009A/1 · Defer experimentation on the existing development laptop and escalate lab viability | Proposed · current-host readiness NO-GO | Out-of-servicing Windows build, unverified capacity for the actual workload, and absent proof of isolation, owner and setup permission, and restoration. Escalate at the 15 December Master Discovery checkpoint. Keep BB-02-009/1 Proposed for a prepared lab. UR-05 remains open, BB-02-003B remains unauthorized and Stage 03 remains NO-GO. No release or execution approval. [Readiness evidence](../evidence/02-plan/task-02-009A.md) |

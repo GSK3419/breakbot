@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
-| Latest task | BB-02-009 · Windows-First Security Architecture Proportionality Review |
+| Latest task | BB-02-009A · Restricted Windows Feasibility Readiness |
 | Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -80,6 +80,8 @@ The operator approved A1–A9 as recommended. UR-03 and UR-04 are resolved at th
 UR-01, UR-02 and UR-05 remain open. No new availability confirmation, verified native Linux access or permission, remote lab approval, or authoritative competition instructions were supplied. The conditional Windows direction and provisional forecast stand. Preserve 14 protected contingency hours and 27 December for submission. Plan closure stays blocked, Stage 03 is NO-GO, and BB-02-003B remains unauthorized. Overall delivery remains Conditional GO. [Conditional readiness](docs/PLAN_READINESS_AUDIT.md#bb-02-008c-conditional-handoff-readiness)
 
 ## Schedule escalation
+
+BB-02-009A records **NO-GO for an experiment on the existing Windows laptop**. The read-only inventory confirmed Windows 11 Home Single Language 22H2 is out of servicing, and it found no verified isolated, owner-permitted and restorable lab. Running security services do not establish effective policy or containment. Escalate viability to Master Discovery for the 15 December checkpoint and identify a prepared, supported and permitted environment before any separate experiment approval. The conditional Windows direction, 14-hour contingency, 27 December target and optional implementation freeze stand. UR-05 remains open, BB-02-003B remains unauthorized, Stage 02 closure remains blocked and Stage 03 remains NO-GO. [Readiness evidence](evidence/02-plan/task-02-009A.md)
 
 BB-02-009 records the operator's preference for compatibility with the existing Windows development environment if BreakBot can meet the approved security requirements responsibly. Linux remains a proposed feasibility option. The restricted native Windows candidate is Proposed for a future authorized assessment on a prepared, isolated and restorable Windows setup. The current laptop and other environments have no qualifying evidence. The 15 December Master Discovery checkpoint, provisional capacity, protected 14-hour contingency and 27 December submission target stand. UR-05 stays open, BB-02-003B stays unauthorized, Stage 02 closure is blocked and Stage 03 remains NO-GO. [Review](docs/SECURITY_ARCHITECTURE_PROPORTIONALITY_REVIEW.md) · [Task evidence](evidence/02-plan/task-02-009.md)
 
