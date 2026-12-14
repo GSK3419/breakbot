@@ -142,3 +142,9 @@ References BB-02-002/1 through /7 identify the seven proposal rows above in orde
 | BB-02-007/3 | Proposed | **Approved sequence and optional freeze (A8–A9).** L01/L01-C, then I01 and J01 and the remaining mandatory milestones. Deferred enhancements stay outside allocation. | Dates, capacity, security evidence, release profile and separate lifecycle approvals retain their gates. Keep the protected contingency for core delivery. |
 
 BB-02-002/3, /6 and /7 keep their existing conditions. UR-01, UR-02 and UR-05 stay open. Master Discovery lab coordination remains pending, with prepared native Linux access and permission unverified and no disposable remote lab approval. Windows stays conditional. Stage 02 closure is blocked, Stage 03 remains NO-GO and BB-02-003B remains unauthorized. [Readiness](PLAN_READINESS_AUDIT.md#bb-02-008c-conditional-handoff-readiness)
+
+## BB-02-009 Windows-first review
+
+| Date | Record | Status | Operator basis and remaining gates |
+| --- | --- | --- | --- |
+| 2026-12-14 | BB-02-009/1 · Evaluate a restricted native Windows profile if a suitable prepared lab is confirmed | Proposed | The operator prefers compatibility with the existing Windows development environment if the approved security requirements can be satisfied responsibly. That preference approves neither a security mechanism nor a release platform. Native Linux remains a feasibility option. Retain evidence, authorization, scope and release gates. No experiment or provisioning authorized. UR-05 stays open, BB-02-003B stays unauthorized, Stage 02 closure remains blocked and Stage 03 remains NO-GO. [Architecture review](SECURITY_ARCHITECTURE_PROPORTIONALITY_REVIEW.md) · [Task evidence](../evidence/02-plan/task-02-009.md) |

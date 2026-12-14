@@ -314,3 +314,7 @@ By end of **15 December**, confirm a plausible prepared native Linux access and 
 ### Repository guidance
 
 Keep AGENTS.md unchanged in Plan. A minimal later proposal can link the frozen contract and approved traceability, require separate recording of CLI process and domain outcomes, preserve incomplete evidence and first attempts, and distinguish deterministic local/CI checks from authorized environment-dependent validation. Final Build-specific security instructions depend on UR-05 and the approved execution profile.
+
+### BB-02-009 platform review update
+
+Linux is a feasibility option rather than an approved platform requirement. A restricted native Windows feasibility profile is Proposed in response to the operator's preference for Windows compatibility when the security requirements can be met. No environment is qualified for this work. The 15 December checkpoint now has a conditional Windows candidate to consider if a prepared, isolated and restorable setup is identified. The existing Linux option remains available for coordination if its prerequisites are met. F01 and UR-05 remain open, F05 retains its schedule and release dependencies, and the BB-02-008C design approvals stand. [Proportionality review](SECURITY_ARCHITECTURE_PROPORTIONALITY_REVIEW.md) · [Disposition](DECISION_LOG.md#bb-02-009-windows-first-review)
