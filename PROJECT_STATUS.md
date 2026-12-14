@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
-| Latest task | BB-02-006 · Test Strategy and Requirements Traceability |
+| Latest task | BB-02-007 · Implementation Roadmap, Capacity Reforecast and Release Strategy |
 | Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -18,7 +18,7 @@
 | Product requirements | BB-01-007 accepted with warnings. Definition of Done and numerical release thresholds remain provisional. |
 | Viability decision | Conditional GO for preparation. BB-01-008 accepted with warnings. |
 | Understand review | BB-01-010A accepted with warnings. [PR #1](https://github.com/GSK3419/breakbot/pull/1) merged at `21e934d60a9fed6752391ff6e0c80086255ad836`. BB-01-010B verified integration and closed Stage 01. |
-| Engineering budget | BB-02-003 operator planning assumptions give 134 gross hours, 113.9 productive at 85% utilization, and 99.9 usable after a protected 14-hour reserve. Protect 27 December for submission. The prior 55/88-hour envelopes need the BB-02-007 reforecast. |
+| Engineering budget | BB-02-007 proposes 47.2, 67.6 or 88 usable hours at 6, 8 or 10 h/day over 15–26 December. Apply 85% utilization and protect 14 hours of contingency and 27 December for submission. Today's remaining hours are unknown and excluded. UR-01 remains open pending capacity and plan confirmation. The prior 99.9-hour estimate is historical. |
 | Financial target | Zero additional paid infrastructure expenditure. |
 | Experimental technology candidates | Direct CDP and Playwright retained for comparison during Plan |
 | Application implementation | Has not started |
@@ -70,6 +70,8 @@ BB-02-004 remains limited to platform-independent data contracts and CLI plannin
 The operator accepted BB-02-004 with warnings. BB-02-005 proposes the detailed 18-case BugLab inventory and evaluation specification, with all three approved categories, 12 additional corrected variants, eight separate negative challenges and the focused Codex comparison. Existing formulas and mandatory integrity gates are preserved. UR-04 remains open pending explicit approval of scoring, applicability and denominator rules before protocol freeze. UR-03 remains Proposed, UR-05 remains open and blocks Stage 03, and BB-02-003B remains unauthorized. No fixture development, benchmark runs or security feasibility tests occurred. Master Discovery's environment decision remains pending and the conditional Windows release direction still applies. [Benchmark proposal](docs/BENCHMARK_DESIGN.md) · [Evaluation specification](docs/EVALUATION_SPECIFICATION.md) · [Task evidence](evidence/02-plan/task-02-005.md)
 
 The operator accepted BB-02-005 with warnings. BB-02-006 maps all 76 approved requirements and A01–A10 to proposed tests, required evidence and lifecycle validation roles. No product checks were executed. UR-03 remains Proposed, UR-04 remains open pending operator approval, UR-05 blocks Stage 03, and BB-02-003B remains unauthorized. Master Discovery's environment decision and UR-02 eligibility remain pending. The conditional Windows release direction, protected 14-hour contingency and 27 December internal submission target continue to apply. [Test strategy](docs/TEST_STRATEGY.md) · [Traceability](docs/REQUIREMENTS_TRACEABILITY.md) · [Task evidence](evidence/02-plan/task-02-006.md)
+
+The operator accepted BB-02-006 with warnings. BB-02-007 proposes conditional delivery windows, approval gates, a capacity reforecast and release readiness checks. The expected workload fits the 10 h/day planning scenario only if a suitable lab, verified boundary, timely approvals and a compatible approved release profile are secured. The organizer's public page does not verify local CLI eligibility or the exact deadline. Independent Plan work can continue with authorization. Stage 03 remains NO-GO. UR-01, UR-02, UR-04 and UR-05 remain open, UR-03 remains Proposed, and BB-02-003B remains unauthorized. Optional implementation stays frozen. [Implementation plan](docs/IMPLEMENTATION_PLAN.md) · [Release strategy](docs/RELEASE_STRATEGY.md) · [Task evidence](evidence/02-plan/task-02-007.md)
 
 ## Schedule escalation
 
