@@ -38,4 +38,4 @@ The [historical December schedule](research/VIABILITY_ASSESSMENT.md#proposed-rem
 | 26 | Automate only after Ship closes. |
 | 27 | Authorized submission and final checks. No implementation allocation. |
 
-Book independent review and explicit approval windows for every transition. A missed dependency shifts the proposed dates and triggers reforecast. UR-05 remains open, UR-03 remains Proposed, and BB-02-003B remains unauthorized. [Critical path and capacity](IMPLEMENTATION_PLAN.md) · [Conditional release strategy](RELEASE_STRATEGY.md)
+Book independent review and explicit approval windows for every transition. A missed dependency shifts the proposed dates and triggers reforecast. UR-03 and UR-04 are resolved at the design level. UR-01, UR-02 and UR-05 remain open, Plan closure is blocked, and BB-02-003B remains unauthorized. [Operator dispositions](DECISION_LOG.md#bb-02-008c-operator-dispositions) [Critical path and capacity](IMPLEMENTATION_PLAN.md) · [Conditional release strategy](RELEASE_STRATEGY.md)

@@ -281,3 +281,36 @@ The 25 IDs below retain their logged disposition. Quoted statements are proposed
 | BB-02-003D/1 · Proposed deferment, assessed-laptop WSL2 NO-GO | “Retain the current-laptop WSL2 NO-GO and defer provisioning and additional candidate work.” | No independent entry gate from this candidate. Keep deferred containers and optional implementation off the schedule. |
 
 After operator review, record explicit dispositions and confirm lab access, availability and authoritative rules through existing coordination. If no viable lab path is confirmed by the checkpoint, escalate capacity and viability without shifting protected submission or contingency time.
+
+## BB-02-008C conditional handoff readiness
+
+**14 December 2026.** The BB-02-008A audit and BB-02-008B review package above are historical snapshots. The operator approved A1–A9 as recommended, with A6 conditional. F02, F03 and F04 are resolved for the approved design. F06 remains corrected. F01, F05 and F07 remain open. [Decision dispositions](DECISION_LOG.md#bb-02-008c-operator-dispositions) · [Task evidence](../evidence/02-plan/task-02-008C.md)
+
+| Area | Design or Plan readiness | Remaining implementation, evaluation or release gate |
+| --- | --- | --- |
+| Requirements | READY | Approved requirements and all three categories are intact. Product acceptance remains unassessed. |
+| Architecture fundamentals | READY WITH WARNINGS | Approved controller/worker, stack, templates and filesystem design. Conditional browser, topology and execution profile still need evidence. |
+| Regression semantics | READY | UR-03 design resolved. Implement and verify readiness, paired outcomes and N01–N08 after authorization. |
+| Data contracts | READY WITH WARNINGS | Approved nine-record model and integrity/partial-publication rules frozen. Exact schema, migration and platform details remain due. |
+| CLI specification | READY WITH WARNINGS | Six operations, terminal codes and process/domain distinction frozen. Syntax, implementation and acceptance remain due. |
+| Benchmark design | READY WITH WARNINGS | Minimum inventory, evaluator-only truth and first holdout retention approved. Topology, fixture implementation and preflight remain due. |
+| Evaluation methodology | READY WITH WARNINGS | UR-04 scoring design resolved. Three repeats per variant require runtime validation; final protocol freeze, comparator details and actual scores remain outstanding. |
+| Test strategy and requirements traceability | READY | Approved for all 76 requirements and 69 Musts. Deterministic CI and separately authorized empirical checks retain distinct gates. No product checks run. |
+| Implementation roadmap | READY WITH WARNINGS | L01/L01-C first, then I01 and J01 and remaining mandatory milestones. Dates are provisional and Stage 03 execution is blocked. |
+| Capacity | BLOCKED | UR-01 has no new confirmed hours, working days, utilization or review windows. |
+| Competition eligibility | BLOCKED | UR-02 has no authoritative CLI eligibility, cutoff, timezone or submission mechanism. |
+| Security feasibility | BLOCKED | UR-05 lacks a verified environment and independent enforcement, containment and resource evidence. |
+| Release profile | BLOCKED | Conditional Windows direction retained. The final profile requires compatibility and independent security proof, eligibility and explicit approval. |
+| Evidence pack | READY WITH WARNINGS | Design approval is recorded. Empirical and release evidence is outstanding, and unverifiable model metadata remains Unknown. |
+
+**Plan closure remains blocked; Stage 03 is NO-GO.** Resolve UR-05 with independently observed allowed and denied outcomes, process-tree containment and cleanup, resource enforcement, isolation and restoration, and operator disposition of the supported local profile. Confirm capacity and review windows, verify rules and settle release applicability before release approval. Plan closure and Stage 03 activation require separate operator decisions and lifecycle approvals. [Security evidence requirements](#ur-05--open-and-blocks-stage-03) · [Lifecycle workflow](ROADMAP.md#stage-workflow)
+
+### Master Discovery checkpoint
+
+Prepared native Linux access, permission and technical prerequisites remain unverified. A disposable remote Linux lab still needs an explicit operator decision on access, isolation, disposal and cost. BB-02-003B remains unauthorized. Keep the existing provisional capacity of **47.2, 67.6 or 88 usable hours** for 6, 8 or 10 hours per day. Protect **14 hours** and **27 December**. No new availability supports a revised forecast.
+
+By end of **15 December**, confirm a plausible prepared native Linux access and authorization path or decide whether to consider a bounded remote lab proposal. If neither path is available, escalate viability and reforecast against 27 December. Stage 03 would remain blocked while waiting, putting the 18 December first-slice target and 19 December latest responsible cutoff at risk. If prepared access and permission are confirmed, the smallest separately authorized follow-up is a read-only prerequisites check. Actual feasibility needs a separate authorized assessment with independent observations and restoration evidence. [Existing coordination handoff](handoffs/02-plan-security-blocker-escalation.md) · [Forecast](IMPLEMENTATION_PLAN.md#critical-path-and-dated-checkpoints)
+
+### Repository guidance
+
+Keep AGENTS.md unchanged in Plan. A minimal later proposal can link the frozen contract and approved traceability, require separate recording of CLI process and domain outcomes, preserve incomplete evidence and first attempts, and distinguish deterministic local/CI checks from authorized environment-dependent validation. Final Build-specific security instructions depend on UR-05 and the approved execution profile.

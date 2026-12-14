@@ -2,6 +2,8 @@
 
 **Status · 13 December 2026.** BB-02-003 approved the modular CLI, controller and supervised worker. BugLab topology and browser selection remain conditional. The security mechanism, detailed semantics and module organization remain proposed. The remainder of this document preserves the BB-02-002 comparison. The delivery baseline is a complete local CLI and 18-case BugLab across all three approved defect categories. [Operator dispositions](DECISION_LOG.md#bb-02-003-operator-dispositions) · [Security design](SECURITY_DESIGN.md) · [Requirements](REQUIREMENTS.md) · [Understand handoff](handoffs/01-understand.md) · [Technology comparison](TECH_STACK.md)
 
+**Design reconciliation · 14 December 2026.** BB-02-008C approved regression readiness and semantics, froze the platform-independent record and CLI design, and approved scoring, benchmark inventory and test planning. Treat earlier references to pending approval of those areas below as historical. The security mechanism, browser, topology and product execution remain gated. [Current dispositions](DECISION_LOG.md#bb-02-008c-operator-dispositions)
+
 ## Application and execution alternatives
 
 | Alternative | Advantages | Costs and disposition |

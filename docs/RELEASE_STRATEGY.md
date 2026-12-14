@@ -39,7 +39,7 @@ Statuses here refer to internal planning unless explicitly sourced to official i
 | Public repository and meaningful Git history | Historical public visibility and existing local stage history. Current live visibility and future releases unverified. | Ship confirms current visibility, approved integrated history and usable final commit/tag/package links. |
 | AGENTS.md and eight lifecycle stages | Instructions, branch names and governance exist. Understand closed. Plan active. | Every remaining stage needs its own chat/session/branch, validation artifacts, approved PR/merge and handoff. Document/Automate reconcile end-to-end links. |
 | Working source and automated tests | Unstarted. Historical controlled spike and documentation-level traceability only. | Build implements; Test/Review record actual suite outcomes, versions, limitations and source provenance. |
-| BugLab results and first holdout | Proposed 18-case inventory and evaluation rules exist. Empirical outputs missing. | Test freezes the approved protocol and retains raw counts, first holdout, corrected pairs, focused comparison and actual results. Review checks claims. |
+| BugLab results and first holdout | Approved 18-case inventory and scoring design exist. Empirical outputs missing. | Test freezes the approved protocol and retains raw counts, first holdout, corrected pairs, focused comparison and actual results. Review checks claims. |
 | Independent security and negative challenges | Blocked by environment and UR-05. Rules and N01–N08 are planned. | Authorized feasibility supports Plan closure. Implemented scope and independent Test evidence, G01–G06 and actual negative results support release review. |
 | Clean install and ordinary developer flow | Planned. Release profile remains conditional. | Ship runs REL01–REL04 as applicable on a clean supported profile with recorded limitations. |
 | Codex evidence index and actual metadata | Index and CSV exist. Actual values have explicit gaps. | Each stage captures actual usage. Document reconciles Unknowns and packages redacted evidence. |
@@ -60,14 +60,14 @@ Use actual operator confirmation, official session metadata or an attributable r
 
 ## Operator decision package
 
-No row is approved by this plan. Decisions that need empirical evidence stay pending. Scope freeze and integrity requirements already constrain the proposal. [Decision log](DECISION_LOG.md) · [Implementation reforecast](IMPLEMENTATION_PLAN.md)
+Release direction remains conditional. BB-02-008C records the design approvals used below. Release decisions that require authoritative instructions or empirical evidence stay pending. [Decision log](DECISION_LOG.md) · [Implementation reforecast](IMPLEMENTATION_PLAN.md)
 
 | Decision | Available for review now | Evidence or authorization required later |
 | --- | --- | --- |
 | Architecture and technology conditions | Preserve the approved modular supervised CLI, TypeScript/Node, templates and filesystem records. Playwright, topology and platform conditions remain explicit. | Browser integration, actual containment and supported platform acceptance. |
-| Regression semantics and N01–N08 | Review the proposed UR-03 state, precedence and challenge rules. [Proposed semantics](REGRESSION_SEMANTICS.md) | Explicit approval before implementation and actual repeat evidence before claims. |
+| Regression semantics and N01–N08 | Approved design and classification precedence. [Execution semantics](REGRESSION_SEMANTICS.md) | Actual repeat and acceptance evidence before verification claims. |
 | Data contracts and CLI structure | Review platform-independent IDs, evidence, output and error behavior. [Draft contracts and CLI](DATA_CONTRACTS_AND_CLI.md) | Freeze platform-sensitive path, environment and enforcement details after UR-05. |
-| Benchmark, scoring and repeats | Review 18-case inventory and evaluator separation, proposed UR-04 membership and rubric rules, and three fresh attempts per side. [Benchmark and scoring](EVALUATION_SPECIFICATION.md) | Operator approval and freeze before final evaluation, with controlled fixture and scope preflight. |
+| Benchmark, scoring and repeats | Approved inventory, evaluator separation and UR-04 scoring. Three fresh executions per variant remain conditional on runtime validation. [Benchmark and scoring](EVALUATION_SPECIFICATION.md) | Final protocol freeze, topology, fixture preflight and authorized execution remain due. |
 | Test strategy and first slice | Review the proposed A01–A10 plan and L01/L01-C first slice. [Test strategy](TEST_STRATEGY.md) | Actual independent scope, runtime and data correctness evidence. |
 | Environment and experiment | Confirm prepared native Linux access or consider a remote lab only explicitly. [Escalation](handoffs/02-plan-security-blocker-escalation.md) | Separately authorize the identified lab, budget if any and experiment. Accept or reject effective evidence for UR-05. BB-02-003B remains unauthorized. |
 | Supported release and competition | Preserve conditional Windows direction and proposed runnable CLI. | Verify official format, deadline, profile and ordinary workflow. Explicit approval for a platform or release change. UR-02 remains open. |

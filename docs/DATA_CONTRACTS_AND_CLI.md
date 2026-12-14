@@ -1,6 +1,6 @@
 # BreakBot data contracts and CLI specification
 
-**Proposed · BB-02-004, refined by BB-02-008B on 14 December 2026.** This draft covers platform-independent contracts and the local CLI. UR-03 remains Proposed. UR-05 remains open and blocks Stage 03. [Requirements](REQUIREMENTS.md) · [Architecture](ARCHITECTURE.md)
+**Platform-independent design frozen · BB-02-008C · 14 December 2026.** BB-02-004/2 approves the nine record types, shared report semantics, evaluator-owned occurrence keys, stable slots, artifact integrity, partial publication, and the six CLI operations and terminal codes. UR-03 is resolved at the design level. UR-05 remains open and blocks Stage 03. [Operator approval](DECISION_LOG.md#bb-02-008c-operator-dispositions) · [Requirements](REQUIREMENTS.md)
 
 ## Record model
 
@@ -18,7 +18,7 @@ Each exported record has a kind, a declared schema version and a stable opaque I
 | Verification pair | Pair ID, test and finding IDs, declared defective and corrected variant identities, protocol and configuration references, frozen slots and versioned side summaries, pair outcome and reasons, source digest comparison, and mandatory evidence references. Keep slot, attempt, repeat aggregate and pair disposition distinct. |
 | Export manifest | Versioned manifest ID, associated run and applicable finding, test and pair IDs, human- and machine-readable report references, artifact entries and finalization state. Both views resolve to the same findings and outcomes. An interrupted export may expose validated partial records with clear status. Publish a completion marker only after all required export validation passes. |
 
-The pair record refers to the designated unchanged test bytes. It binds authorization, variants and effective run configuration separately from those bytes. A verified claim requires the intended defective failure, a healthy corrected pass, the applicable repeat protocol, matching source checksums, valid configuration and readiness, and complete mandatory evidence. Evidence required for verification cannot be substituted with an omission reason. The detailed execution precedence, outcome vocabulary and repeat aggregation remain **Proposed** under UR-03. Reports preserve approved concepts for detected, reproduced, generated, validated failure, verified, not verified, incomplete, inconclusive and invalid. [Report requirements](REQUIREMENTS.md#report-requirements) · [Verification status semantics](REQUIREMENTS.md#verification-status-semantics) · [Proposed attempt and pair semantics](REGRESSION_SEMANTICS.md)
+The pair record refers to the designated unchanged test bytes. It binds authorization, variants and effective run configuration separately from those bytes. A verified claim requires the intended defective failure, a healthy corrected pass, the applicable repeat protocol, matching source checksums, valid configuration and readiness, and complete mandatory evidence. Evidence required for verification cannot be substituted with an omission reason. The detailed execution precedence, outcome vocabulary and repeat aggregation are approved design under UR-03. Reports preserve approved concepts for detected, reproduced, generated, validated failure, verified, not verified, incomplete, inconclusive and invalid. [Report requirements](REQUIREMENTS.md#report-requirements) · [Verification status semantics](REQUIREMENTS.md#verification-status-semantics) · [Proposed attempt and pair semantics](REGRESSION_SEMANTICS.md)
 
 ## Validation, safe output and failures
 
@@ -37,13 +37,15 @@ Both report views require an explicit verification disposition even before testi
 
 ### Scheduled slots and actual attempts
 
-Freeze the designated primary test ID and digest, pair ID, protocol version and slots before execution. The slot key is `(pair ID, side, ordinal)`. Side is defective or corrected and ordinal starts at one. Each slot carries the expected variant ID/version, or explicit missing-variant reason when that input never existed. Three slots per side remain Proposed. Keep both schedules when either variant is unavailable. At sealing every slot has one actual terminal attempt or an explicit nonexecution reason. A started cancellation has an actual attempt record. An unresolved slot in a snapshot declares its state and prevents completion.
+Freeze the designated primary test ID and digest, pair ID, protocol version and slots before execution. The slot key is `(pair ID, side, ordinal)`. Side is defective or corrected and ordinal starts at one. Each slot carries the expected variant ID/version, or explicit missing-variant reason when that input never existed. Three slots per side are conditionally approved subject to runtime validation. Keep both schedules when either variant is unavailable. At sealing every slot has one actual terminal attempt or an explicit nonexecution reason. A started cancellation has an actual attempt record. An unresolved slot in a snapshot declares its state and prevents completion.
 
-An actual paired attempt binds back to its slot, run and test. Check actual variant and source digest against the designated values whenever observed and require both for a conclusive assertion. Reject duplicate keys, reused attempt IDs, dangling or mismatched references, variant substitution and conflicting digests. An interruption before provenance or assertion collection preserves the actual stop and missing facts without fabricating execution metadata. Preserve first attempts. Diagnostic reruns have distinct IDs and a separate schedule, and cannot replace a frozen slot result. Side summaries and pair outcomes use the slot ledger and [proposed precedence](REGRESSION_SEMANTICS.md#repeats-and-pair-dispositions).
+An actual paired attempt binds back to its slot, run and test. Check actual variant and source digest against the designated values whenever observed and require both for a conclusive assertion. Reject duplicate keys, reused attempt IDs, dangling or mismatched references, variant substitution and conflicting digests. An interruption before provenance or assertion collection preserves the actual stop and missing facts without fabricating execution metadata. Preserve first attempts. Diagnostic reruns have distinct IDs and a separate schedule, and cannot replace a frozen slot result. Side summaries and pair outcomes use the slot ledger and [approved precedence](REGRESSION_SEMANTICS.md#repeats-and-pair-dispositions).
 
-## Proposed CLI operations
+<a id="proposed-cli-operations"></a>
 
-The operation names and logical inputs below are Proposed. They specify behavior without fixing operating-system flags, invocation paths or worker transport. Operator-supplied authorization references go through preflight for any operation that can contact a website. Missing scope, unresolved authority, or unavailable enforcement prevents target traffic. Informational and evidence-only operations do not revisit targets.
+## Approved CLI operations
+
+The six operation names and logical behavior below are approved and frozen at the design level. They specify behavior without fixing operating-system flags, invocation paths or worker transport. Operator-supplied authorization references go through preflight for any operation that can contact a website. Missing scope, unresolved authority, or unavailable enforcement prevents target traffic. Informational and evidence-only operations do not revisit targets.
 
 | Operation | Logical inputs | Observable output |
 | --- | --- | --- |
@@ -54,7 +56,9 @@ The operation names and logical inputs below are Proposed. They specify behavior
 | `export` | Existing run or pair reference, output selection and requested public formats | Validated evidence manifest and artifact references, with completed, partial or failed publication outcome. Selectively omit sensitive artifacts with reason. |
 | `help` | Optional operation name | Inputs, outputs and constraints for the selected operation. No target access. |
 
-### Proposed process exit codes
+<a id="proposed-process-exit-codes"></a>
+
+### Approved process exit codes
 
 For all six operations, a handled terminal result in machine mode emits one versioned stdout record with operation, process status, exit code, domain status or explicit absence, safe reason and validated artifact references. Human mode uses stdout for results and requested content. Stderr carries safe errors, recovery advice and diagnostics, plus progress if FR46 is allocated. If mode selection is unparseable, send safe usage to stderr. A forced termination can leave the streams incomplete. Use actual supervisor and retained-record evidence for its disposition.
 
@@ -80,7 +84,7 @@ Reject invalid invocation before evaluation. A disqualifying policy incident ove
 
 Synthetic examples include a scan with a reproduced 404 returning 0 with findings, a valid defective pass and corrected assertion failure returning 0 with Not verified, a corrected service failure returning 4 with Incomplete, cancellation returning 5 with Incomplete and changed test bytes returning 6 with Invalid. An export of a valid Not verified pair returns 0 with a finalized manifest and retains the recorded pair result.
 
-**Contract freeze gate.** Require explicit approval of BB-02-004/2 for the record, slot, artifact, exit-code and stream conventions. Resolve exact schema versions, migration and command syntax before freezing CLI acceptance. Approve UR-03 before dependent verification implementation and UR-04 before evaluator protocol freeze. All numeric mappings above remain Proposed.
+**Contract freeze boundary.** The approved record relationships, validation, evaluator ownership, slot and artifact rules, CLI operations and codes 0/2/3/4/5/6 are frozen as platform-independent design. Preserve separate process and domain outcomes. A code 0 alone provides no Verified evidence. Exact production schemas, migration, invocation syntax, retention, and implementation and acceptance remain pending. Platform-specific authorization, enforcement, endpoint profiles, transport, resources and teardown remain gated by UR-05. The repeat count is subject to runtime validation and final evaluation-run freeze remains separate.
 
 ## Requirement trace and pending decisions
 
