@@ -160,3 +160,34 @@ BB-02-002/3, /6 and /7 keep their existing conditions. UR-01, UR-02 and UR-05 st
 | Date | Record | Status | Basis and next decision |
 | --- | --- | --- | --- |
 | 2026-12-14 | BB-02-010/1 · Reassess delivery viability with approved scope retained | Proposed | Recommend Option D at the 15 December Master Discovery checkpoint. The current laptop is a feasibility NO-GO, no prepared lab and permissions are verified, operator availability is unconfirmed and official eligibility is unverified. A remains a recovery path if a feasible profile is confirmed promptly. B and C need formal operator and Master Discovery review and independently enforced scope. Preserve 76 requirements, 69 Musts, 14 protected hours, 27 December and the optional freeze. UR-05 remains open, BB-02-003B remains unauthorized, Stage 02 closure remains blocked and Stage 03 remains NO-GO. [Decision brief](handoffs/02-plan-delivery-viability-decision.md) · [Task evidence](../evidence/02-plan/task-02-010.md) |
+
+## BB-02-015 effective workbench baseline and architecture review
+
+| Date | Decision | Status | Basis and dependencies |
+| --- | --- | --- | --- |
+| 2026-12-15 | MD-02-STR-005 · Establish BB-RW-APPROVED-2026-12-15-v1 | **Approved** | The explicit operator approval names BB-RW-DRAFT-2026-12-15-v1 and O1–O4. Preserve the exact archival files and original historical baseline. O5 remains pending. [Baseline and SHA-256 digests](WORKBENCH_BASELINE.md) |
+| 2026-12-15 | RW-UR05-P1 · Workbench applicability and separate validation | **Approved disposition · validation open** | Apply the revised workbench assurance and G04-RW. Historical UR-05 remains open under its original independent obligations. Effective evaluator access and workbench evidence remain due. BB-02-003B remains unauthorized. |
+| 2026-12-15 | BB-02-015/P1–P4 · Workbench architecture, C-015-1 admission, evaluator boundary and Build plan | **Proposed · pending review** | Modular local CLI, scoped fixtures and browser mediation, observable cleanup, separate local evaluator access, L01-first sequence and phased acceptance. No empirical pass, final architecture, implementation or stage transition approved. O5 and explicit lifecycle authorizations gate progression. [Architecture package](proposals/bb-02-015-workbench-architecture.md) · [71-Must trace](proposals/bb-02-015-workbench-traceability.md) · [Task evidence](../evidence/02-plan/task-02-015.md) |
+
+## BB-02-016 final Plan audit and Build handoff
+
+| Date | Decision | Status | Basis and remaining gates |
+| --- | --- | --- | --- |
+| 2026-12-15 | MD-02-STR-008 · P1 and P2 including C-015-1 | **Approved** | Operator approved the workbench architecture and exact fixture-reference amendment. Historical records, approved snapshot, remaining frozen contracts and all mandatory controls remain intact. [Workbench contract](proposals/bb-02-015-workbench-architecture.md#frozen-contracts-and-approvals) |
+| 2026-12-15 | MD-02-STR-008 · P3 evaluator separation | **Conditionally approved** | Check viable access path early in M01. Require effective separation and actual denied-read evidence under the implemented runtime during authorized Test before official scoring. Workbench validation remains open. |
+| 2026-12-15 | MD-02-STR-008 · Existing-laptop development and Windows gate | **Approved gate change** | Defer Windows upgrade and supported Windows qualification to the release gate. Permit development on the existing laptop only after separate Build activation, with documented limitations and execution safeguards. No additional broad investigation, host change, implementation or experiment authorized. |
+| 2026-12-15 | P4 and unresolved O5 · Delivery and lifecycle | **Pending** | Confirm availability and review windows, resolve official competition format, and qualify the release profile at Ship. Historical UR-05 remains open. BB-02-003B is unauthorized. Plan closure, integration and Stage 03 authorization remain separate. Preserve ₹0, optional freeze, 14-hour contingency and 27 December internal target. [Final handoff](handoffs/02-plan-build-handoff.md) |
+
+## BB-02-017 local integration authorization
+
+The operator’s explicit BB-02-017 authorization, supplied with the task on 15 December 2026, adopts the relevant dispositions in Master Discovery’s MD-02-STR-009 audit review. BB-02-016 is accepted with warnings at summary-review level. This authorizes only review, validation, selective staging and local Plan commits.
+
+| Item | Disposition |
+| --- | --- |
+| O1–O4, P1 and P2 / C-015-1 | Approved under the recorded baseline and architecture decisions. The approved snapshot, frozen contracts and evaluation gates retain their existing scope. |
+| P3 | Conditionally approved. Effective evaluator separation and actual denied-read acceptance before official scoring remain mandatory. |
+| P4 | Conditionally approved for delivery planning. No release, test or lifecycle gate is waived. Actual capacity is due before Build authorization and reviewer availability before applicable reviews. |
+| O5 | Partially resolved. Future offline development may use the existing laptop after Build authorization and applicable checks. Validate dependencies and safeguards before dependent activity. Serviced Windows qualification remains a release gate and official competition eligibility remains unresolved before final release strategy. |
+| Build entry | Approved in principle, subject to verified Plan integration, formal Stage 02 closure and separate Stage 03 authorization. Neither stage action is authorized by BB-02-017. |
+
+Keep historical UR-05 and Workbench validation open and BB-02-003B unauthorized. Preserve ₹0, optional freeze, the 14-hour contingency and the 27 December internal submission target. [Plan gates and handoff](handoffs/02-plan-build-handoff.md)

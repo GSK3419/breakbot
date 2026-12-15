@@ -3,7 +3,7 @@
 | Item | Status |
 | --- | --- |
 | Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
-| Latest task | BB-02-010 · Delivery Viability and MVP Scope Decision Package |
+| Latest task | BB-02-017 · Plan Integration and Local Commit |
 | Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
@@ -104,3 +104,21 @@ The coordination chat's earlier compressed proposal is preserved below. BB-01-00
 | Internal submission | 27 December |
 
 See the [initialization handoff](docs/handoffs/00-initialization.md), [roadmap](docs/ROADMAP.md), [decision log](docs/DECISION_LOG.md), and [evidence index](evidence/EVIDENCE_INDEX.md).
+
+## BB-02-015 approved workbench baseline and architecture planning
+
+**15 December 2026.** MD-02-STR-005 approved the exact workbench proposal and O1–O4. The workbench's effective baseline is [BB-RW-APPROVED-2026-12-15-v1](docs/WORKBENCH_BASELINE.md), with 78 requirements, 71 Musts, five Shoulds and two Coulds. The original baseline remains an approved historical record. Historical acceptance evidence is not workbench evidence.
+
+The [architecture and Build plan](docs/proposals/bb-02-015-workbench-architecture.md), [71-Must trace](docs/proposals/bb-02-015-workbench-traceability.md) and proposed C-015-1 contract amendment await review. O5 is pending for a qualified Windows profile on existing equipment, actual operator and review capacity and official competition eligibility. Effective evaluator separation and workbench safeguards remain unverified under approved RW-UR05-P1. Historical UR-05 is open, BB-02-003B remains unauthorized, and Stage 02 closure and Stage 03 activation remain blocked. Keep the optional freeze, protected 14-hour reserve and 27 December internal submission target. [Task evidence](evidence/02-plan/task-02-015.md)
+
+## BB-02-016 final Plan audit and Build handoff
+
+**15 December 2026 · PASS WITH WARNINGS.** MD-02-STR-008 approved P1 and P2 (C-015-1), and conditionally approved P3 with effective access separation and actual denied-read evidence required. The approved workbench snapshot and original requirements are unchanged. The [final audit](docs/PLAN_READINESS_AUDIT.md#bb-02-016-final-plan-audit) and [Build handoff](docs/handoffs/02-plan-build-handoff.md) are ready for operator review.
+
+The Windows upgrade and supported Windows qualification are release gates. The existing laptop may be used for development after separate Build authorization, subject to applicable safeguards. P4 and unresolved O5 items remain pending. Actual capacity, reviewer windows, effective evaluator separation and competition eligibility remain unconfirmed. Preserve ₹0, the optional freeze, the 14-hour contingency, the 18 December first-slice target and 19 December escalation checkpoint, and the 27 December internal submission target. Historical UR-05 remains open, BB-02-003B is unauthorized, Stage 02 is open and Stage 03 is NO-GO. [Task evidence](evidence/02-plan/task-02-016.md)
+
+## BB-02-017 local Plan integration
+
+**15 December 2026.** The operator accepted BB-02-016 with warnings and authorized local integration of the approved Plan records following Master Discovery disposition MD-02-STR-009. O1–O4, P1 and P2/C-015-1 are approved. P3 remains conditional on effective evaluator access separation and actual denied-read evidence. P4 is conditionally approved for delivery planning and O5 is partially resolved. Conditional Build entry is approved in principle. Verified Plan integration, formal Stage 02 closure and separate Stage 03 authorization still apply.
+
+Future offline Build work may use the existing laptop under applicable safeguards once authorized. Actual operator capacity and reviewer windows remain unconfirmed. Supported Windows qualification stays at Ship and official eligibility remains open before final release strategy. Historical UR-05 and Workbench validation stay open, BB-02-003B remains unauthorized, Stage 02 is open and Stage 03 remains NO-GO pending explicit authorization. Preserve ₹0, optional freeze, protected 14-hour contingency and 27 December submission target. [Build handoff](docs/handoffs/02-plan-build-handoff.md)

@@ -322,3 +322,21 @@ Linux is a feasibility option rather than an approved platform requirement. A re
 ### BB-02-010 delivery viability checkpoint
 
 BB-02-009A recorded NO-GO for an experiment on the current Windows laptop. BB-02-010 proposes keeping the approved scope and reassessing viability at the 15 December Master Discovery checkpoint. F01 and F05 remain open. New active-effort sensitivities exclude completed audit and decision work and stay provisional because lab access, availability and submission rules are unconfirmed. The restricted developer MVP and controlled BugLab demonstration remain unapplied proposals. UR-05 remains open, BB-02-003B remains unauthorized, Stage 02 closure remains blocked and Stage 03 remains NO-GO. [Master Discovery decision brief](handoffs/02-plan-delivery-viability-decision.md)
+
+## BB-02-016 final Plan audit
+
+**15 December 2026 · PASS WITH WARNINGS for the audit and handoff.** The approved workbench proposal digests match the effective baseline record. All 78 approved requirements reconcile to the inventory, with 71 Musts mapped and seven optional rows frozen. No empirical validation was performed. Historical requirements, acceptance and feasibility evidence retain their original scope. [Baseline and digests](WORKBENCH_BASELINE.md) · [Mandatory trace](proposals/bb-02-015-workbench-traceability.md#mandatory-traceability-register) · [Validation evidence](../evidence/02-plan/task-02-016.md)
+
+| Area | Audited disposition |
+| --- | --- |
+| Architecture and contracts | **P1 and P2 approved** under MD-02-STR-008. C-015-1 is the only logical amendment. Preserve all other frozen rules and historical records. |
+| Evaluator access | **P3 conditional.** M01 identifies the feasible access/custody path. Formal implemented-context denied-read with readable positives is mandatory before official scoring. No early precheck earns G05 credit. |
+| Windows development and release | Existing laptop permitted for separately authorized development with safeguards. The upgrade and supported release qualification **move to the release gate**. The operator's tool reports do not establish runtime or dependency qualification. |
+| Scope and first Verified | All mandatory controls and minimum adverse-outcome handling apply before first Verified. M06 retains full negative challenge coverage. Approved G04-RW has no empirical pass. |
+| Capacity, eligibility and closure | **P4 and unresolved O5 pending.** Actual capacity/reviewer windows and official competition rules are unconfirmed. The handoff is ready for operator review. Separate Git, closure and Build authorization are required. |
+
+Stage 02 remains open and Stage 03 NO-GO. Historical UR-05 is open, BB-02-003B unauthorized and workbench validation open. [Gate owners and executable handoff](handoffs/02-plan-build-handoff.md#starting-context-and-gate-owners)
+
+### BB-02-017 integration disposition
+
+The operator accepted the BB-02-016 audit with warnings and explicitly authorized local Plan integration only, following Master Discovery’s MD-02-STR-009 summary review. The P4/O5 status recorded above describes the earlier audit. **P4 is now conditionally approved for delivery planning and O5 partially resolved.** Before authorizing Build, verify Plan integration and formal Stage 02 closure, confirm remaining operator capacity and issue separate Stage 03 authorization. Reviewer windows are due before applicable reviews. The approved first task remains offline fixture admission and automated tests with no listener, browser or HTTP traffic. Browser execution, synthetic fixture traffic, effective evaluator separation, official benchmark acceptance, serviced Windows qualification and official eligibility retain their individual gates. [Current Build handoff](handoffs/02-plan-build-handoff.md)
