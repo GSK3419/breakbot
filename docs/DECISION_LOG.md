@@ -191,3 +191,14 @@ The operator’s explicit BB-02-017 authorization, supplied with the task on 15 
 | Build entry | Approved in principle, subject to verified Plan integration, formal Stage 02 closure and separate Stage 03 authorization. Neither stage action is authorized by BB-02-017. |
 
 Keep historical UR-05 and Workbench validation open and BB-02-003B unauthorized. Preserve ₹0, optional freeze, the 14-hour contingency and the 27 December internal submission target. [Plan gates and handoff](handoffs/02-plan-build-handoff.md)
+
+## BB-02-020 verified Plan merge and closure
+
+| Item | Disposition |
+| --- | --- |
+| MD-02-STR-012 operator acceptance | Approved. The operator accepted BB-02-019 with warnings, reviewed PR #2 at `c37316e0db0a856f76d7c569fb79faf28cfe296e` and granted formal operator acceptance. No independent third-party or GitHub review approval is claimed. |
+| Plan integration | [PR #2](https://github.com/GSK3419/breakbot/pull/2) merged with a merge commit at **23:02:38 IST on 15 December 2026**. Merge commit `71ba23597b4f57460d50375c54d74289cfd88cee` preserves both the approved main ancestor and reviewed Plan head, with a tree identical to the reviewed head. The Plan branch is retained. |
+| Stage 02 closure | Authorized under MD-02-STR-012, effective after verified integration and publication of the closure records. |
+| Stage 03 entry | Pending separate authorization and confirmed operator capacity. The published closure tip of main is the proposed Build baseline. No Build branch or Stage 03 activation is authorized. |
+
+Retain P1/P2 approved, P3/P4 conditional and O5 partially resolved. Keep dependency and execution safeguards, evaluator separation and actual denied-read acceptance, benchmark rules, supported Windows release qualification, competition eligibility and reviewer requirements. Historical UR-05 and workbench validation remain open. BB-02-003B remains unauthorized. [Closure evidence](../evidence/02-plan/task-02-020.md) · [Build handoff](handoffs/02-plan-build-handoff.md)

@@ -2,9 +2,9 @@
 
 | Item | Status |
 | --- | --- |
-| Active stage | Stage 02 · Plan, authorized by the operator on 13 December 2026. Stage 01 · Understand closed with warnings. |
-| Latest task | BB-02-017 · Plan Integration and Local Commit |
-| Integration branch | `main`. Plan work begins on local `stage/02-plan`. The `stage/01-understand` branch is retained. |
+| Lifecycle status | Stage 02 · Plan closes with warnings on verified publication of the BB-02-020 closure record. Stage 03 · Build remains pending separate authorization. Stage 01 · Understand closed with warnings. |
+| Latest task | BB-02-020 · Plan Merge, Integration Verification and Closure |
+| Integration branch | `main`. The `stage/02-plan` and `stage/01-understand` branches are retained. The verified closure tip on `main` is the proposed Build baseline. |
 | Initialization | Stage 00 completed and accepted. BB-01-001 verified the closure commit on local and live GitHub `main`. |
 | BreakBot and BugLab | Evidence-first local QA workflow approved for MVP planning. BugLab is the primary controlled benchmark. |
 | Problem discovery | Working problem definition approved. Secondary research provisionally approved for further investigation. |
@@ -122,3 +122,9 @@ The Windows upgrade and supported Windows qualification are release gates. The e
 **15 December 2026.** The operator accepted BB-02-016 with warnings and authorized local integration of the approved Plan records following Master Discovery disposition MD-02-STR-009. O1–O4, P1 and P2/C-015-1 are approved. P3 remains conditional on effective evaluator access separation and actual denied-read evidence. P4 is conditionally approved for delivery planning and O5 is partially resolved. Conditional Build entry is approved in principle. Verified Plan integration, formal Stage 02 closure and separate Stage 03 authorization still apply.
 
 Future offline Build work may use the existing laptop under applicable safeguards once authorized. Actual operator capacity and reviewer windows remain unconfirmed. Supported Windows qualification stays at Ship and official eligibility remains open before final release strategy. Historical UR-05 and Workbench validation stay open, BB-02-003B remains unauthorized, Stage 02 is open and Stage 03 remains NO-GO pending explicit authorization. Preserve ₹0, optional freeze, protected 14-hour contingency and 27 December submission target. [Build handoff](docs/handoffs/02-plan-build-handoff.md)
+
+## BB-02-020 verified Plan integration and closure
+
+The operator formally accepted [PR #2](https://github.com/GSK3419/breakbot/pull/2) and authorized BB-02-020 under MD-02-STR-012. GitHub merged the reviewed head `c37316e0db0a856f76d7c569fb79faf28cfe296e` using merge commit `71ba23597b4f57460d50375c54d74289cfd88cee` at **23:02:38 IST on 15 December 2026**. The local main fast-forward, exact reviewed tree and both approved snapshot digests were verified. The local and remote Plan branch is retained at the reviewed head. No independent third-party review is claimed.
+
+Stage 02 closes with warnings on verified publication of this closure record. The published closure tip of main is the proposed Stage 03 baseline. **Build remains NO-GO until actual remaining operator capacity is confirmed and Stage 03 is explicitly authorized.** No Build branch has been created. P1 and P2 remain approved. P3 and P4 remain conditional, and O5 is partially resolved. Execution and dependency checks, actual evaluator denied-read acceptance, benchmark integrity, supported Windows release qualification, official competition eligibility and applicable reviewer availability stay at their assigned gates. Historical UR-05 and workbench validation remain open, and BB-02-003B remains unauthorized. Keep ₹0, the optional freeze, the protected 14 hours and the 27 December target. [Closure evidence](evidence/02-plan/task-02-020.md) · [Build handoff](docs/handoffs/02-plan-build-handoff.md)
