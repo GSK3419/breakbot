@@ -2,6 +2,8 @@
 
 **Platform-independent design frozen · BB-02-008C · 14 December 2026.** BB-02-004/2 approves the nine record types, shared report semantics, evaluator-owned occurrence keys, stable slots, artifact integrity, partial publication, and the six CLI operations and terminal codes. UR-03 is resolved at the design level. UR-05 remains open and blocks Stage 03. [Operator approval](DECISION_LOG.md#bb-02-008c-operator-dispositions) · [Requirements](REQUIREMENTS.md)
 
+**Workbench applicability.** The frozen material below preserves the original contract and its historical gate language. For `BB-RW-APPROVED-2026-12-15-v1`, apply approved [C-015-1](proposals/bb-02-015-workbench-architecture.md#frozen-contracts-and-approvals) to scan and verify inputs. The workbench admits reviewed fixture and variant references under explicit grants. Keep the remaining frozen contract and use the [workbench gate sequence](handoffs/02-plan-build-handoff.md#starting-context-and-gate-owners) for entry and execution. Historical UR-05 remains open under the original baseline.
+
 ## Record model
 
 Each exported record has a kind, a declared schema version and a stable opaque ID. Use positive integer schema versions per record kind, starting at 1 after approval. Readers validate the version and required fields before use and surface unsupported versions explicitly. Stable references use kind plus ID. IDs are assigned by the trusted controller and never derived from a page-provided title, URL, locator, or file name. Imported records and references are untrusted until validated. All timestamps record UTC; elapsed durations use a monotonic measurement. A run captures effective versions and configuration references so a later reader can interpret its outcomes.
